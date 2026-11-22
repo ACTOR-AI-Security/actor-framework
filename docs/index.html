@@ -180,8 +180,8 @@
       <p>Current frameworks were built to secure people and conventional systems. AI is neither. An agent acts like a user, but it is not a person. A model runs like software, but its behavior is not deterministic. Both can be manipulated by the content they read, and both change over time.</p>
       <p>ACTOR treats AI as its own class of actor. Agents get their own identity, delegated authority, supervision, and offboarding. Controls assume manipulation and misbehavior, and limit what a compromised AI can do.</p>
       <div class="stats">
-        <div class="stat"><b>135</b><span>controls</span></div>
-        <div class="stat"><b>7</b><span>functions</span></div>
+        <div class="stat"><b>53</b><span>AI-specific controls</span></div>
+        <div class="stat"><b>82</b><span>extensions of practices you already run</span></div>
         <div class="stat"><b>3</b><span>implementation tiers</span></div>
         <div class="stat"><b>18</b><span>Essentials to start with</span></div>
       </div>
@@ -193,13 +193,13 @@
       <h2 id="functions-h">Seven functions</h2>
       <p>Govern sets direction for all of them. The other six run as a loop. A new tool, a model update, detected drift, or an incident sends a system back through the cycle.</p>
       <div class="grid">
-        <div class="card"><div class="code">GVN</div><h3>Govern</h3><p>Who is accountable for AI risk, what uses are allowed, and how AI risk is classified.</p><div class="count">22 controls</div></div>
-        <div class="card"><div class="code">INV</div><h3>Inventory</h3><p>What AI exists, who owns it, and what it can reach.</p><div class="count">9 controls</div></div>
-        <div class="card"><div class="code">DEL</div><h3>Delegate</h3><p>Agents as security principals, with their own identity, least authority, and human approval for high-impact actions.</p><div class="count">22 controls</div></div>
-        <div class="card"><div class="code">HRD</div><h3>Harden</h3><p>Secure platform configuration, a trusted supply chain, protected data with known provenance, and secure development.</p><div class="count">32 controls</div></div>
-        <div class="card"><div class="code">DEF</div><h3>Defend</h3><p>Protects AI while it runs, and limits what a manipulated model or agent can reach and do.</p><div class="count">19 controls</div></div>
-        <div class="card"><div class="code">MTR</div><h3>Monitor</h3><p>Logging, agent behavior baselines, model drift, vulnerability management, and ongoing adversarial testing.</p><div class="count">19 controls</div></div>
-        <div class="card"><div class="code">RSP</div><h3>Respond</h3><p>AI incident response: revoke agent authority, roll back models, prompts, or data, and keep critical processes running.</p><div class="count">12 controls</div></div>
+        <div class="card"><div class="code">GVN</div><h3>Govern</h3><p>Who is accountable for AI risk, what uses are allowed, and how AI risk is classified.</p><div class="count">2 AI-specific, 20 extend existing practice</div></div>
+        <div class="card"><div class="code">INV</div><h3>Inventory</h3><p>What AI exists, who owns it, and what it can reach.</p><div class="count">2 AI-specific, 7 extend existing practice</div></div>
+        <div class="card"><div class="code">DEL</div><h3>Delegate</h3><p>Agents as security principals, with their own identity, least authority, and human approval for high-impact actions.</p><div class="count">15 AI-specific, 7 extend existing practice</div></div>
+        <div class="card"><div class="code">HRD</div><h3>Harden</h3><p>Secure platform configuration, a trusted supply chain, protected data with known provenance, and secure development.</p><div class="count">10 AI-specific, 22 extend existing practice</div></div>
+        <div class="card"><div class="code">DEF</div><h3>Defend</h3><p>Protects AI while it runs, and limits what a manipulated model or agent can reach and do.</p><div class="count">16 AI-specific, 3 extend existing practice</div></div>
+        <div class="card"><div class="code">MTR</div><h3>Monitor</h3><p>Logging, agent behavior baselines, model drift, vulnerability management, and ongoing adversarial testing.</p><div class="count">6 AI-specific, 13 extend existing practice</div></div>
+        <div class="card"><div class="code">RSP</div><h3>Respond</h3><p>AI incident response: revoke agent authority, roll back models, prompts, or data, and keep critical processes running.</p><div class="count">2 AI-specific, 10 extend existing practice</div></div>
       </div>
     </div>
   </section>
@@ -218,13 +218,26 @@
     </div>
   </section>
 
-  <section id="start" aria-labelledby="start-h">
+  <section aria-labelledby="kinds">
+    <div class="wrap">
+      <h2 id="kinds">Two kinds of controls</h2>
+      <p><strong>53 are New.</strong> AI-specific work with no usual equivalent in an existing security program: agent identity and delegation, action risk levels and human approval, untrusted content, agent behavior baselines, halt mechanisms. These are the framework. They are concentrated in Delegate, Defend, and Harden.</p>
+      <p><strong>82 are Extends.</strong> Each adds AI scope to a practice you already run, such as identity and access management, data protection, incident response, or logging. You meet one by updating the control you already have, not by building a parallel AI version. The framework lists them grouped by practice, one short table each, so the owner of that practice can be handed theirs.</p>
+      <p>For an organization that only consumes vendor AI, the split is 27 New controls and 67 extensions. Control IDs, tiers, profiles, and the crosswalk are the same for both kinds.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/ACTOR-AI-Security/actor-framework/blob/main/FRAMEWORK.md#part-one-ai-specific-controls">Part One: the 53 New controls</a>
+        <a class="btn" href="https://github.com/ACTOR-AI-Security/actor-framework/blob/main/FRAMEWORK.md#part-two-extensions-of-existing-practice">Part Two: the 82 extensions by practice</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" class="alt" aria-labelledby="start-h">
     <div class="wrap">
       <h2 id="start-h">Where to start</h2>
       <ol class="steps">
         <li><strong>Pick your deployment profile.</strong> Consumed (you use vendor AI as delivered), Configured (you also build agents or assistants on vendor platforms), or Built (you also develop or host your own AI).</li>
         <li><strong>Start with the 18 ACTOR Essentials.</strong> They address the most common AI failures for organizations that mainly use vendor AI.</li>
-        <li><strong>Work through your tier.</strong> Controls marked Extends add AI scope to something you already do. Controls marked New are AI-specific work.</li>
+        <li><strong>Work through your tier.</strong> Start with the New controls in Part One, which are the AI-specific work. Then hand each Part Two table to the owner of that practice to add AI scope to what they already run.</li>
       </ol>
       <table>
         <thead><tr><th>Profile</th><th>Who it fits</th><th>Controls</th></tr></thead>
@@ -237,7 +250,7 @@
     </div>
   </section>
 
-  <section class="alt" aria-labelledby="map">
+  <section aria-labelledby="map">
     <div class="wrap">
       <h2 id="map">Mapped to the frameworks you already use</h2>
       <p>Every control maps to NIST CSF 2.0, NIST SP 800-53 Rev 5, the NIST AI RMF 1.0, the OWASP Top 10 for LLM Applications (2025), and the OWASP Top 10 for Agentic Applications (2026). Reuse your existing audits and evidence.</p>
@@ -249,7 +262,7 @@
     </div>
   </section>
 
-  <section id="comment" aria-labelledby="comment-h">
+  <section id="comment" class="alt" aria-labelledby="comment-h">
     <div class="wrap two">
       <div>
         <h2 id="comment-h">Comment on the draft</h2>
@@ -268,7 +281,7 @@
     </div>
   </section>
 
-  <section class="alt" aria-labelledby="book">
+  <section aria-labelledby="book">
     <div class="wrap">
       <h2 id="book">The companion book</h2>
       <p><em>The AI Security and Governance Field Guide: Protecting Your Organization in the Age of AI</em> is based on the ACTOR AI Security Framework. It gives leaders checklists, templates, and a 90-day plan to adopt AI with confidence.</p>

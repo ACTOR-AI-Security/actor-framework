@@ -26,17 +26,17 @@ Its premise is simple. AI is a new class of actor. An agent acts like a user but
 
 ## At a glance
 
-135 controls across seven functions: 50 Foundational, 71 Managed, 14 Advanced.
+135 controls across seven functions: 53 New (AI-specific) and 82 Extends (additions to practices you already run). By tier: 50 Foundational, 71 Managed, 14 Advanced.
 
-| Function | Code | Controls |
-| --- | --- | --- |
-| Govern | GVN | 22 |
-| Inventory | INV | 9 |
-| Delegate | DEL | 22 |
-| Harden | HRD | 32 |
-| Defend | DEF | 19 |
-| Monitor | MTR | 19 |
-| Respond | RSP | 12 |
+| Function | Code | New | Extends | Total |
+| --- | --- | --- | --- | --- |
+| Govern | GVN | 2 | 20 | 22 |
+| Inventory | INV | 2 | 7 | 9 |
+| Delegate | DEL | 15 | 7 | 22 |
+| Harden | HRD | 10 | 22 | 32 |
+| Defend | DEF | 16 | 3 | 19 |
+| Monitor | MTR | 6 | 13 | 19 |
+| Respond | RSP | 2 | 10 | 12 |
 
 ## Two kinds of controls: New and Extends
 
@@ -64,13 +64,15 @@ Extends controls are still specific. "Include AI in your IAM program" would not 
 | Secure configuration management | 4 |
 | Twelve other practices | 21 |
 
-For a Consumed organization, 67 of its 94 applicable controls are Extends. Most of the work is updating what you have. The `relation` and `extends` fields in the control spreadsheet carry these tags, so you can sort the Extends controls by the practice they belong to and hand each group to the person who owns it.
+For a Consumed organization, the split is 27 New controls and 67 extensions. Most of the work is updating what you have.
+
+[FRAMEWORK.md](FRAMEWORK.md) is organized this way: [Part One](FRAMEWORK.md#part-one-ai-specific-controls) holds the 53 New controls by function, and [Part Two](FRAMEWORK.md#part-two-extensions-of-existing-practice) holds the 82 Extends controls grouped by practice, one table each, ready to hand to the person who owns that practice. The `relation` and `extends` fields in the control spreadsheet carry the same tags.
 
 ## Where to start
 
 1. **Pick your deployment profile.** Consumed (you use vendor AI as delivered), Configured (you also build agents or assistants on vendor platforms), or Built (you also develop or host your own AI). Controls outside your profile do not apply.
 2. **Start with the 18 ACTOR Essentials.** They address the most common real AI failures for organizations that mainly use vendor AI.
-3. **Work through your tier.** Controls marked Extends add AI scope to something you already do. Controls marked New are AI-specific work.
+3. **Work through your tier.** Start with the New controls in Part One. Then hand each Part Two table to the owner of that practice to add AI scope to what they already run.
 
 See [Adopting ACTOR](FRAMEWORK.md#adopting-actor-alongside-your-existing-program) for the Essentials list, profile counts, and the practices each control extends. The [control spreadsheet](controls/actor-controls.csv) can be filtered by profile, tier, and Essentials.
 

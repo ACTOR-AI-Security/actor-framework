@@ -2,6 +2,8 @@
 
 ## v0.1.2 (2026-11-04)
 
+*Documentation update, 2026-11-22.* FRAMEWORK.md is reorganized into two parts: Part One lists the 53 New (AI-specific) controls by function, and Part Two lists the 82 Extends controls grouped by the existing practice each one belongs to. The README and site now lead with the same split. No control text, ID, tier, profile, or mapping changed. Prompted by reviewer feedback that the catalog read as 135 controls of equal weight.
+
 A maintenance release during the comment period. No control IDs changed and no controls were removed, so references to earlier IDs remain valid. Changes align the Delegate function with the ten design tenets for agent identity, authentication, and authorization that NIST published in October 2026, and with public comments on those tenets. They also close gaps in how ACTOR protects data that AI systems log, store, and learn from.
 
 - New DEL-ID-05 (Advanced): in agents the organization builds or hosts, agent identity is bound to the workload and its approved configuration through workload attestation or an equivalent mechanism.
@@ -25,7 +27,7 @@ A maintenance release during the comment period. No control IDs changed and no c
 - New informative mapping of the NIST agent identity design tenets to ACTOR controls, in the Standards mapping section.
 - New view of ACTOR controls organized by NIST CSF 2.0 category and subcategory, so organizations running a CSF program can place ACTOR controls in their existing profile.
 - New six-step procedure in the adoption section for adding ACTOR to an existing control program, using the Extends table, the crosswalk, and the CSF view.
-- Control count is 135: 50 Foundational, 71 Managed, 14 Advanced. Profiles: Consumed 94, Configured 110, Built 135.
+- Control count is 135: 50 Foundational, 71 Managed, 14 Advanced. Profiles: Consumed 94, Configured 111, Built 135.
 
 ## v0.1.1 (2026-10-30)
 
