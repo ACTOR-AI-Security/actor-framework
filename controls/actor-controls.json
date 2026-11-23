@@ -33,7 +33,8 @@
               "map_nist_sp800_53": "PM-2, PM-9",
               "map_nist_ai_rmf": "GOVERN 2.3, GOVERN 2.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "5.1, 5.3, A.3.2"
             },
             {
               "id": "GVN-AC-02",
@@ -53,7 +54,8 @@
               "map_nist_sp800_53": "CM-8, PM-10",
               "map_nist_ai_rmf": "GOVERN 2.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "5.3, A.3.2, A.10.2"
             },
             {
               "id": "GVN-AC-03",
@@ -73,7 +75,8 @@
               "map_nist_sp800_53": "PM-2, PM-29",
               "map_nist_ai_rmf": "GOVERN 2.1, GOVERN 3.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "5.3, A.3.2"
             },
             {
               "id": "GVN-AC-04",
@@ -93,7 +96,8 @@
               "map_nist_sp800_53": "PM-6, CA-7",
               "map_nist_ai_rmf": "MEASURE 1.1, GOVERN 1.5",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.2, 9.1"
             },
             {
               "id": "GVN-AC-05",
@@ -113,7 +117,8 @@
               "map_nist_sp800_53": "CA-2, CA-7",
               "map_nist_ai_rmf": "MEASURE 1.3, GOVERN 1.5",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "9.2, 9.3"
             }
           ]
         },
@@ -139,7 +144,8 @@
               "map_nist_sp800_53": "PL-4, AC-20",
               "map_nist_ai_rmf": "GOVERN 1.2",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "5.2, A.2.2, A.9.2"
             },
             {
               "id": "GVN-PO-02",
@@ -159,7 +165,8 @@
               "map_nist_sp800_53": "PL-4, IA-5",
               "map_nist_ai_rmf": "GOVERN 1.2",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.2.2, A.9.2"
             },
             {
               "id": "GVN-PO-03",
@@ -179,7 +186,8 @@
               "map_nist_sp800_53": "PL-1",
               "map_nist_ai_rmf": "GOVERN 1.5, GOVERN 1.2",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.2.4, 9.3"
             },
             {
               "id": "GVN-PO-04",
@@ -199,7 +207,8 @@
               "map_nist_sp800_53": "CM-8, PM-5",
               "map_nist_ai_rmf": "GOVERN 1.6",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI10"
+              "map_owasp_agentic_2026": "ASI10",
+              "map_iso_42001": "A.9.4, A.6.2.6"
             }
           ]
         },
@@ -225,7 +234,8 @@
               "map_nist_sp800_53": "RA-2, RA-3",
               "map_nist_ai_rmf": "MAP 1.5, MAP 5.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.1.2, 8.2"
             },
             {
               "id": "GVN-RK-02",
@@ -245,7 +255,8 @@
               "map_nist_sp800_53": "CA-6, RA-3",
               "map_nist_ai_rmf": "MAP 5.1, MANAGE 1.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.1.4, 8.4, A.6.2.5"
             },
             {
               "id": "GVN-RK-03",
@@ -265,7 +276,8 @@
               "map_nist_sp800_53": "CA-5, RA-7",
               "map_nist_ai_rmf": "MANAGE 1.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.1.3, 8.3"
             },
             {
               "id": "GVN-RK-04",
@@ -285,7 +297,8 @@
               "map_nist_sp800_53": "PM-9, PM-28",
               "map_nist_ai_rmf": "GOVERN 1.3, MAP 1.5",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "5.1, 6.1.2, 6.2"
             }
           ]
         },
@@ -311,7 +324,8 @@
               "map_nist_sp800_53": "PM-9, PM-28",
               "map_nist_ai_rmf": "GOVERN 1.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "4.1, 4.2, A.2.3"
             },
             {
               "id": "GVN-CO-02",
@@ -331,7 +345,8 @@
               "map_nist_sp800_53": "PM-9, PM-28",
               "map_nist_ai_rmf": "GOVERN 1.1, MAP 1.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "4.1, 4.2, A.10.2"
             },
             {
               "id": "GVN-CO-03",
@@ -351,7 +366,8 @@
               "map_nist_sp800_53": "AU-11, CA-7",
               "map_nist_ai_rmf": "GOVERN 1.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "7.5, 9.1"
             }
           ]
         },
@@ -377,7 +393,8 @@
               "map_nist_sp800_53": "SR-6, SA-9",
               "map_nist_ai_rmf": "GOVERN 6.1, MAP 4.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "8.1, A.10.3"
             },
             {
               "id": "GVN-TP-02",
@@ -397,7 +414,8 @@
               "map_nist_sp800_53": "SA-4, SA-9",
               "map_nist_ai_rmf": "GOVERN 6.1, MAP 4.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.10.2, A.10.3"
             },
             {
               "id": "GVN-TP-03",
@@ -417,7 +435,8 @@
               "map_nist_sp800_53": "SR-6, SA-9, CP-2",
               "map_nist_ai_rmf": "GOVERN 6.2, MANAGE 3.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "9.1, A.10.3"
             },
             {
               "id": "GVN-TP-04",
@@ -437,7 +456,8 @@
               "map_nist_sp800_53": "SR-4, SR-8",
               "map_nist_ai_rmf": "MAP 4.1, MANAGE 3.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.2, A.10.3"
             }
           ]
         },
@@ -463,7 +483,8 @@
               "map_nist_sp800_53": "AT-2, AT-4",
               "map_nist_ai_rmf": "GOVERN 2.2",
               "map_owasp_llm_2025": "LLM09",
-              "map_owasp_agentic_2026": "ASI09"
+              "map_owasp_agentic_2026": "ASI09",
+              "map_iso_42001": "7.2, 7.3, A.4.6"
             },
             {
               "id": "GVN-WF-02",
@@ -483,7 +504,8 @@
               "map_nist_sp800_53": "AT-3, AT-4",
               "map_nist_ai_rmf": "GOVERN 2.2",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "7.2, A.4.6"
             }
           ]
         }
@@ -516,7 +538,8 @@
               "map_nist_sp800_53": "CM-8, PM-5",
               "map_nist_ai_rmf": "GOVERN 1.6",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "4.3, A.4.2, A.4.5"
             },
             {
               "id": "INV-AS-02",
@@ -536,7 +559,8 @@
               "map_nist_sp800_53": "CM-8, SR-4",
               "map_nist_ai_rmf": "GOVERN 1.6",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.2, A.6.2.7"
             },
             {
               "id": "INV-AS-03",
@@ -556,7 +580,8 @@
               "map_nist_sp800_53": "MP-6, SI-12",
               "map_nist_ai_rmf": "GOVERN 1.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.5, A.6.2.6"
             }
           ]
         },
@@ -582,7 +607,8 @@
               "map_nist_sp800_53": "CM-8, AC-2",
               "map_nist_ai_rmf": "GOVERN 1.6, MANAGE 2.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI10"
+              "map_owasp_agentic_2026": "ASI10",
+              "map_iso_42001": "A.3.2, A.4.2, A.9.4"
             },
             {
               "id": "INV-AG-02",
@@ -602,7 +628,8 @@
               "map_nist_sp800_53": "CM-8",
               "map_nist_ai_rmf": "GOVERN 1.6",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.4.2, A.4.4"
             }
           ]
         },
@@ -628,7 +655,8 @@
               "map_nist_sp800_53": "CM-8, SI-4, AC-20",
               "map_nist_ai_rmf": "GOVERN 1.6",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "ASI10"
+              "map_owasp_agentic_2026": "ASI10",
+              "map_iso_42001": "A.4.2, A.9.2"
             },
             {
               "id": "INV-SH-02",
@@ -648,7 +676,8 @@
               "map_nist_sp800_53": "AC-2, IA-5",
               "map_nist_ai_rmf": "GOVERN 1.6, MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.4.2, A.9.2"
             }
           ]
         },
@@ -674,7 +703,8 @@
               "map_nist_sp800_53": "PL-2, SI-12",
               "map_nist_ai_rmf": "MAP 1.1, GOVERN 1.6",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.7.2"
             },
             {
               "id": "INV-DF-02",
@@ -694,7 +724,8 @@
               "map_nist_sp800_53": "CM-8, SR-4",
               "map_nist_ai_rmf": "GOVERN 1.6, MAP 4.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.4.4, A.6.2.7"
             }
           ]
         }
@@ -727,7 +758,8 @@
               "map_nist_sp800_53": "IA-9, AC-2, IA-5",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             },
             {
               "id": "DEL-ID-02",
@@ -747,7 +779,8 @@
               "map_nist_sp800_53": "IA-5, IA-9, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM07",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             },
             {
               "id": "DEL-ID-03",
@@ -767,7 +800,8 @@
               "map_nist_sp800_53": "CM-7, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.9.2, A.9.4"
             },
             {
               "id": "DEL-ID-04",
@@ -787,7 +821,8 @@
               "map_nist_sp800_53": "SC-39, SC-7",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             },
             {
               "id": "DEL-ID-05",
@@ -807,7 +842,8 @@
               "map_nist_sp800_53": "IA-9, IA-5, SI-7",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03, ASI10"
+              "map_owasp_agentic_2026": "ASI03, ASI10",
+              "map_iso_42001": "A.6.1.3, A.6.2.5"
             }
           ]
         },
@@ -833,7 +869,8 @@
               "map_nist_sp800_53": "AU-2, AU-3, IA-9",
               "map_nist_ai_rmf": "MEASURE 2.8, MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.2.8, A.9.2"
             },
             {
               "id": "DEL-DG-02",
@@ -853,7 +890,8 @@
               "map_nist_sp800_53": "AC-3, AC-6, CA-2",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.9.2, A.9.4"
             },
             {
               "id": "DEL-DG-03",
@@ -873,7 +911,8 @@
               "map_nist_sp800_53": "IA-9, SC-8, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06, LLM01",
-              "map_owasp_agentic_2026": "ASI07, ASI08"
+              "map_owasp_agentic_2026": "ASI07, ASI08",
+              "map_iso_42001": "A.6.1.3, A.6.2.5"
             },
             {
               "id": "DEL-DG-04",
@@ -893,7 +932,8 @@
               "map_nist_sp800_53": "CM-11, AC-20, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.9.2, A.10.2"
             },
             {
               "id": "DEL-DG-05",
@@ -913,7 +953,8 @@
               "map_nist_sp800_53": "AU-10, AC-3, IA-9",
               "map_nist_ai_rmf": "MAP 3.5, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06, LLM01",
-              "map_owasp_agentic_2026": "ASI01, ASI07"
+              "map_owasp_agentic_2026": "ASI01, ASI07",
+              "map_iso_42001": "A.6.1.3, A.9.4"
             }
           ]
         },
@@ -939,7 +980,8 @@
               "map_nist_sp800_53": "AC-6, AC-3",
               "map_nist_ai_rmf": "MEASURE 2.7, MAP 3.5",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03, ASI02"
+              "map_owasp_agentic_2026": "ASI03, ASI02",
+              "map_iso_42001": "A.9.2, A.9.4"
             },
             {
               "id": "DEL-LA-02",
@@ -959,7 +1001,8 @@
               "map_nist_sp800_53": "AC-5, AC-6, AC-2",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03, ASI10"
+              "map_owasp_agentic_2026": "ASI03, ASI10",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             },
             {
               "id": "DEL-LA-03",
@@ -979,7 +1022,8 @@
               "map_nist_sp800_53": "PL-2, AC-6",
               "map_nist_ai_rmf": "MAP 3.5, GOVERN 3.2",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI02"
+              "map_owasp_agentic_2026": "ASI02",
+              "map_iso_42001": "A.6.2.2, A.9.4"
             },
             {
               "id": "DEL-LA-04",
@@ -999,7 +1043,8 @@
               "map_nist_sp800_53": "CM-7, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 2.4",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI10"
+              "map_owasp_agentic_2026": "ASI10",
+              "map_iso_42001": "A.6.2.6, A.9.2"
             },
             {
               "id": "DEL-LA-05",
@@ -1019,7 +1064,8 @@
               "map_nist_sp800_53": "AC-6, AC-5, AC-2",
               "map_nist_ai_rmf": "MEASURE 2.7, MAP 3.5",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03, ASI02"
+              "map_owasp_agentic_2026": "ASI03, ASI02",
+              "map_iso_42001": "A.3.2, A.9.2"
             }
           ]
         },
@@ -1045,7 +1091,8 @@
               "map_nist_sp800_53": "AC-6, AC-3, CM-7",
               "map_nist_ai_rmf": "MAP 3.5, GOVERN 3.2",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI02, ASI08"
+              "map_owasp_agentic_2026": "ASI02, ASI08",
+              "map_iso_42001": "A.5.4, A.6.2.6, A.9.2"
             },
             {
               "id": "DEL-AP-02",
@@ -1065,7 +1112,8 @@
               "map_nist_sp800_53": "AU-10, SC-23, AC-3",
               "map_nist_ai_rmf": "MAP 3.5, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM01, LLM06",
-              "map_owasp_agentic_2026": "ASI09, ASI01"
+              "map_owasp_agentic_2026": "ASI09, ASI01",
+              "map_iso_42001": "A.6.2.6, A.9.2"
             },
             {
               "id": "DEL-AP-03",
@@ -1085,7 +1133,8 @@
               "map_nist_sp800_53": "AC-6, AU-6, AC-3",
               "map_nist_ai_rmf": "MAP 3.5, GOVERN 3.2",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI09"
+              "map_owasp_agentic_2026": "ASI09",
+              "map_iso_42001": "A.9.2"
             },
             {
               "id": "DEL-AP-04",
@@ -1105,7 +1154,8 @@
               "map_nist_sp800_53": "PM-22, PM-28",
               "map_nist_ai_rmf": "GOVERN 5.2, MAP 3.5",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.5.4, A.8.2, A.9.3"
             },
             {
               "id": "DEL-AP-05",
@@ -1125,7 +1175,8 @@
               "map_nist_sp800_53": "IA-2, IA-11, AU-3",
               "map_nist_ai_rmf": "MEASURE 2.7, MAP 3.5",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI09, ASI03"
+              "map_owasp_agentic_2026": "ASI09, ASI03",
+              "map_iso_42001": "A.9.2"
             }
           ]
         },
@@ -1151,7 +1202,8 @@
               "map_nist_sp800_53": "AC-2, AC-6",
               "map_nist_ai_rmf": "GOVERN 1.5, MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "9.1, A.9.2"
             },
             {
               "id": "DEL-LC-02",
@@ -1171,7 +1223,8 @@
               "map_nist_sp800_53": "AC-2, PS-4, PS-5",
               "map_nist_ai_rmf": "GOVERN 1.7, MANAGE 2.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI10, ASI03"
+              "map_owasp_agentic_2026": "ASI10, ASI03",
+              "map_iso_42001": "A.4.6, A.9.2"
             }
           ]
         }
@@ -1204,7 +1257,8 @@
               "map_nist_sp800_53": "CM-6, CM-2",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.5, A.6.2.7"
             },
             {
               "id": "HRD-CF-02",
@@ -1224,7 +1278,8 @@
               "map_nist_sp800_53": "IA-2, CM-5, AU-2",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             },
             {
               "id": "HRD-CF-03",
@@ -1244,7 +1299,8 @@
               "map_nist_sp800_53": "CM-6, CA-7",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "9.1, A.6.2.6"
             },
             {
               "id": "HRD-CF-04",
@@ -1264,7 +1320,8 @@
               "map_nist_sp800_53": "IA-2, SC-7, AC-3",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM10",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.5, A.6.2.5"
             },
             {
               "id": "HRD-CF-05",
@@ -1284,7 +1341,8 @@
               "map_nist_sp800_53": "CM-7, CM-3",
               "map_nist_ai_rmf": "MANAGE 3.1, MAP 4.2",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.5, A.6.2.6"
             },
             {
               "id": "HRD-CF-06",
@@ -1304,7 +1362,8 @@
               "map_nist_sp800_53": "CM-6, CM-7, CM-11",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM01, LLM06",
-              "map_owasp_agentic_2026": "ASI05, ASI04"
+              "map_owasp_agentic_2026": "ASI05, ASI04",
+              "map_iso_42001": "A.6.2.5, A.9.2"
             }
           ]
         },
@@ -1330,7 +1389,8 @@
               "map_nist_sp800_53": "CM-11, CM-7, SR-6",
               "map_nist_ai_rmf": "MAP 4.1, MAP 4.2",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.4.4, A.10.3"
             },
             {
               "id": "HRD-SC-02",
@@ -1350,7 +1410,8 @@
               "map_nist_sp800_53": "SI-7, CM-14, CM-3",
               "map_nist_ai_rmf": "MANAGE 3.1, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM03, LLM01",
-              "map_owasp_agentic_2026": "ASI04, ASI01"
+              "map_owasp_agentic_2026": "ASI04, ASI01",
+              "map_iso_42001": "A.4.4, A.6.2.5"
             },
             {
               "id": "HRD-SC-03",
@@ -1370,7 +1431,8 @@
               "map_nist_sp800_53": "SR-4, SR-11, SI-7",
               "map_nist_ai_rmf": "MAP 4.1, MANAGE 3.2",
               "map_owasp_llm_2025": "LLM03, LLM04",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.7.3, A.7.5, A.10.3"
             },
             {
               "id": "HRD-SC-04",
@@ -1390,7 +1452,8 @@
               "map_nist_sp800_53": "SI-7, SI-3, SC-39",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 3.2",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04, ASI05"
+              "map_owasp_agentic_2026": "ASI04, ASI05",
+              "map_iso_42001": "A.4.4, A.7.5"
             }
           ]
         },
@@ -1416,7 +1479,8 @@
               "map_nist_sp800_53": "AC-3, AC-16",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.7.2"
             },
             {
               "id": "HRD-DP-02",
@@ -1436,7 +1500,8 @@
               "map_nist_sp800_53": "AC-3, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02, LLM08",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.9.2"
             },
             {
               "id": "HRD-DP-03",
@@ -1456,7 +1521,8 @@
               "map_nist_sp800_53": "RA-8, PT-2",
               "map_nist_ai_rmf": "MEASURE 2.10, GOVERN 1.1",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.1.4, A.5.2, A.5.4"
             },
             {
               "id": "HRD-DP-04",
@@ -1476,7 +1542,8 @@
               "map_nist_sp800_53": "SI-12, AU-11, MP-6",
               "map_nist_ai_rmf": "MEASURE 2.10, GOVERN 1.7",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "7.5, A.4.3, A.6.2.8"
             },
             {
               "id": "HRD-DP-05",
@@ -1496,7 +1563,8 @@
               "map_nist_sp800_53": "AC-6, AC-3",
               "map_nist_ai_rmf": "MEASURE 2.10, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM02, LLM08",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.6.2.5"
             },
             {
               "id": "HRD-DP-06",
@@ -1516,7 +1584,8 @@
               "map_nist_sp800_53": "AC-4, SC-7, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.9.2"
             },
             {
               "id": "HRD-DP-07",
@@ -1536,7 +1605,8 @@
               "map_nist_sp800_53": "AC-20, SC-7, AC-4",
               "map_nist_ai_rmf": "MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.5, A.9.2"
             },
             {
               "id": "HRD-DP-08",
@@ -1556,7 +1626,8 @@
               "map_nist_sp800_53": "SC-28, AC-3, SC-4",
               "map_nist_ai_rmf": "MEASURE 2.10, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM08, LLM02",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "A.4.3, A.7.2"
             },
             {
               "id": "HRD-DP-09",
@@ -1576,7 +1647,8 @@
               "map_nist_sp800_53": "AC-6, PS-6, PS-7",
               "map_nist_ai_rmf": "MEASURE 2.10, GOVERN 6.1",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.6, A.7.6"
             },
             {
               "id": "HRD-DP-10",
@@ -1596,7 +1668,8 @@
               "map_nist_sp800_53": "AC-6, SA-8",
               "map_nist_ai_rmf": "MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.2, A.7.2"
             }
           ]
         },
@@ -1622,7 +1695,8 @@
               "map_nist_sp800_53": "SR-4, SA-4",
               "map_nist_ai_rmf": "MAP 4.1, GOVERN 6.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.7.5, A.8.5, A.10.3"
             },
             {
               "id": "HRD-PV-02",
@@ -1642,7 +1716,8 @@
               "map_nist_sp800_53": "SR-4, CM-8",
               "map_nist_ai_rmf": "MAP 4.1, GOVERN 1.6",
               "map_owasp_llm_2025": "LLM04, LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.7.3, A.7.5"
             },
             {
               "id": "HRD-PV-03",
@@ -1662,7 +1737,8 @@
               "map_nist_sp800_53": "SI-10, SI-7",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.1",
               "map_owasp_llm_2025": "LLM04, LLM01",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.7.3, A.7.4"
             },
             {
               "id": "HRD-PV-04",
@@ -1682,7 +1758,8 @@
               "map_nist_sp800_53": "SR-4, SI-7, CM-2",
               "map_nist_ai_rmf": "MEASURE 2.8, MAP 2.3",
               "map_owasp_llm_2025": "LLM04, LLM03",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.7.5, A.7.6"
             },
             {
               "id": "HRD-PV-05",
@@ -1702,7 +1779,8 @@
               "map_nist_sp800_53": "SI-19, SA-11",
               "map_nist_ai_rmf": "MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.7.4, A.7.6"
             }
           ]
         },
@@ -1728,7 +1806,8 @@
               "map_nist_sp800_53": "SC-28, AC-3, SC-12",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.5, A.6.2.5"
             },
             {
               "id": "HRD-MP-02",
@@ -1748,7 +1827,8 @@
               "map_nist_sp800_53": "SA-11, RA-3",
               "map_nist_ai_rmf": "MEASURE 2.10, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.4, A.7.2"
             }
           ]
         },
@@ -1774,7 +1854,8 @@
               "map_nist_sp800_53": "CM-3, CM-2",
               "map_nist_ai_rmf": "MEASURE 2.7, GOVERN 1.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.3, A.6.2.7"
             },
             {
               "id": "HRD-DV-02",
@@ -1794,7 +1875,8 @@
               "map_nist_sp800_53": "SA-3, SA-11, SA-15, RA-3",
               "map_nist_ai_rmf": "MEASURE 2.7, MAP 5.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI01 to ASI10"
+              "map_owasp_agentic_2026": "ASI01 to ASI10",
+              "map_iso_42001": "A.6.1.3, A.6.2.2, A.6.2.4"
             },
             {
               "id": "HRD-DV-03",
@@ -1814,7 +1896,8 @@
               "map_nist_sp800_53": "SA-11, SR-3, SA-15",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM03, LLM05",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.6.1.3, A.6.2.4"
             },
             {
               "id": "HRD-DV-04",
@@ -1834,7 +1917,8 @@
               "map_nist_sp800_53": "IA-5, AC-3, SA-11",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM07, LLM06",
-              "map_owasp_agentic_2026": "ASI03"
+              "map_owasp_agentic_2026": "ASI03",
+              "map_iso_42001": "A.6.1.3, A.6.2.3"
             },
             {
               "id": "HRD-DV-05",
@@ -1854,7 +1938,8 @@
               "map_nist_sp800_53": "IA-9, AC-3, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03, ASI07"
+              "map_owasp_agentic_2026": "ASI03, ASI07",
+              "map_iso_42001": "A.6.1.3, A.6.2.5"
             }
           ]
         }
@@ -1887,7 +1972,8 @@
               "map_nist_sp800_53": "AC-6, CM-7, AC-5",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 1.3",
               "map_owasp_llm_2025": "LLM01, LLM06",
-              "map_owasp_agentic_2026": "ASI01, ASI02"
+              "map_owasp_agentic_2026": "ASI01, ASI02",
+              "map_iso_42001": "A.6.1.3, A.9.4"
             },
             {
               "id": "DEF-IN-02",
@@ -1907,7 +1993,8 @@
               "map_nist_sp800_53": "SI-10, SA-8",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 1.3",
               "map_owasp_llm_2025": "LLM01",
-              "map_owasp_agentic_2026": "ASI01"
+              "map_owasp_agentic_2026": "ASI01",
+              "map_iso_42001": "A.6.1.3, A.6.2.2"
             },
             {
               "id": "DEF-IN-03",
@@ -1927,7 +2014,8 @@
               "map_nist_sp800_53": "SI-10, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.13",
               "map_owasp_llm_2025": "LLM01",
-              "map_owasp_agentic_2026": "ASI01"
+              "map_owasp_agentic_2026": "ASI01",
+              "map_iso_42001": "A.6.1.3, A.6.2.6"
             }
           ]
         },
@@ -1953,7 +2041,8 @@
               "map_nist_sp800_53": "SI-10, SI-15, SA-8",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM05",
-              "map_owasp_agentic_2026": "ASI05"
+              "map_owasp_agentic_2026": "ASI05",
+              "map_iso_42001": "A.6.1.3, A.6.2.4"
             },
             {
               "id": "DEF-OU-02",
@@ -1973,7 +2062,8 @@
               "map_nist_sp800_53": "SI-15, AC-4",
               "map_nist_ai_rmf": "MEASURE 2.10, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.6.2.6"
             },
             {
               "id": "DEF-OU-03",
@@ -1993,7 +2083,8 @@
               "map_nist_sp800_53": "SI-15, AU-2",
               "map_nist_ai_rmf": "MEASURE 2.6, MANAGE 2.2",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.5.4, A.6.2.6, A.9.3"
             },
             {
               "id": "DEF-OU-04",
@@ -2013,7 +2104,8 @@
               "map_nist_sp800_53": "SC-39, SI-10, AC-6",
               "map_nist_ai_rmf": "MANAGE 1.3, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM05, LLM06",
-              "map_owasp_agentic_2026": "ASI05"
+              "map_owasp_agentic_2026": "ASI05",
+              "map_iso_42001": "A.6.1.3, A.6.2.5"
             },
             {
               "id": "DEF-OU-05",
@@ -2033,7 +2125,8 @@
               "map_nist_sp800_53": "SI-10, SI-4, AU-2",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.6",
               "map_owasp_llm_2025": "LLM07, LLM01",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.6, A.9.3"
             }
           ]
         },
@@ -2059,7 +2152,8 @@
               "map_nist_sp800_53": "SC-7, AC-4, CM-7",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 1.3",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI02"
+              "map_owasp_agentic_2026": "ASI02",
+              "map_iso_42001": "A.4.5, A.6.2.5"
             },
             {
               "id": "DEF-TL-02",
@@ -2079,7 +2173,8 @@
               "map_nist_sp800_53": "SC-5, SC-6",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 2.2",
               "map_owasp_llm_2025": "LLM10",
-              "map_owasp_agentic_2026": "ASI08"
+              "map_owasp_agentic_2026": "ASI08",
+              "map_iso_42001": "A.4.5, A.6.2.6"
             },
             {
               "id": "DEF-TL-03",
@@ -2099,7 +2194,8 @@
               "map_nist_sp800_53": "AC-3, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 1.3",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI02, ASI03"
+              "map_owasp_agentic_2026": "ASI02, ASI03",
+              "map_iso_42001": "A.6.1.3, A.6.2.6"
             },
             {
               "id": "DEF-TL-04",
@@ -2119,7 +2215,8 @@
               "map_nist_sp800_53": "IA-8, SC-5, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.4",
               "map_owasp_llm_2025": "LLM10",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.6, A.10.4"
             },
             {
               "id": "DEF-TL-05",
@@ -2139,7 +2236,8 @@
               "map_nist_sp800_53": "SC-39, AC-6, CM-7",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 1.3",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI05"
+              "map_owasp_agentic_2026": "ASI05",
+              "map_iso_42001": "A.4.5, A.6.2.5"
             },
             {
               "id": "DEF-TL-06",
@@ -2159,7 +2257,8 @@
               "map_nist_sp800_53": "SI-17, SC-24, IR-4",
               "map_nist_ai_rmf": "MANAGE 2.4, MANAGE 2.3",
               "map_owasp_llm_2025": "LLM06, LLM10",
-              "map_owasp_agentic_2026": "ASI10, ASI08"
+              "map_owasp_agentic_2026": "ASI10, ASI08",
+              "map_iso_42001": "A.6.2.6, A.9.2"
             },
             {
               "id": "DEF-TL-07",
@@ -2179,7 +2278,8 @@
               "map_nist_sp800_53": "AC-3, AC-24",
               "map_nist_ai_rmf": "MANAGE 1.3, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM01, LLM06",
-              "map_owasp_agentic_2026": "ASI01, ASI03"
+              "map_owasp_agentic_2026": "ASI01, ASI03",
+              "map_iso_42001": "A.6.1.3, A.9.2"
             }
           ]
         },
@@ -2205,7 +2305,8 @@
               "map_nist_sp800_53": "AC-3, CM-5, AU-2",
               "map_nist_ai_rmf": "MEASURE 2.7, MAP 2.3",
               "map_owasp_llm_2025": "LLM04, LLM08",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "A.4.3, A.7.3"
             },
             {
               "id": "DEF-PS-02",
@@ -2225,7 +2326,8 @@
               "map_nist_sp800_53": "AC-16, SR-4",
               "map_nist_ai_rmf": "MAP 2.3, MEASURE 2.7",
               "map_owasp_llm_2025": "LLM08, LLM04",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "A.7.3, A.7.5"
             },
             {
               "id": "DEF-PS-03",
@@ -2245,7 +2347,8 @@
               "map_nist_sp800_53": "AC-3, SI-10",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.10",
               "map_owasp_llm_2025": "LLM01",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "A.4.3, A.9.2"
             },
             {
               "id": "DEF-PS-04",
@@ -2265,7 +2368,8 @@
               "map_nist_sp800_53": "SI-7, SI-10",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 3.3",
               "map_owasp_llm_2025": "LLM04",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.7.2, A.7.4"
             }
           ]
         }
@@ -2298,7 +2402,8 @@
               "map_nist_sp800_53": "AU-2, AU-11, AU-12",
               "map_nist_ai_rmf": "MEASURE 2.8, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.8"
             },
             {
               "id": "MTR-LG-02",
@@ -2318,7 +2423,8 @@
               "map_nist_sp800_53": "AU-2, AU-9",
               "map_nist_ai_rmf": "MEASURE 2.8, MEASURE 2.10",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.6.2.8"
             },
             {
               "id": "MTR-LG-03",
@@ -2338,7 +2444,8 @@
               "map_nist_sp800_53": "AU-6, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.4, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.6, A.6.2.8"
             },
             {
               "id": "MTR-LG-04",
@@ -2358,7 +2465,8 @@
               "map_nist_sp800_53": "AU-3, AU-10, AU-12",
               "map_nist_ai_rmf": "MEASURE 2.8",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI03, ASI07"
+              "map_owasp_agentic_2026": "ASI03, ASI07",
+              "map_iso_42001": "A.6.2.3, A.6.2.8"
             },
             {
               "id": "MTR-LG-05",
@@ -2378,7 +2486,8 @@
               "map_nist_sp800_53": "AU-9, AU-10, AC-6",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.8",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI10, ASI03"
+              "map_owasp_agentic_2026": "ASI10, ASI03",
+              "map_iso_42001": "A.6.2.8"
             },
             {
               "id": "MTR-LG-06",
@@ -2398,7 +2507,8 @@
               "map_nist_sp800_53": "AU-11, SI-12, AU-9",
               "map_nist_ai_rmf": "MEASURE 2.10",
               "map_owasp_llm_2025": "LLM02",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.3, A.6.2.8"
             }
           ]
         },
@@ -2424,7 +2534,8 @@
               "map_nist_sp800_53": "SI-4, AU-6",
               "map_nist_ai_rmf": "MEASURE 2.4, MANAGE 4.1",
               "map_owasp_llm_2025": "LLM01",
-              "map_owasp_agentic_2026": "ASI01, ASI10"
+              "map_owasp_agentic_2026": "ASI01, ASI10",
+              "map_iso_42001": "9.1, A.6.2.6"
             },
             {
               "id": "MTR-BH-02",
@@ -2444,7 +2555,8 @@
               "map_nist_sp800_53": "SI-4, AU-6",
               "map_nist_ai_rmf": "MEASURE 2.4, MEASURE 3.1",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI10, ASI02"
+              "map_owasp_agentic_2026": "ASI10, ASI02",
+              "map_iso_42001": "A.6.2.6, A.9.4"
             },
             {
               "id": "MTR-BH-03",
@@ -2464,7 +2576,8 @@
               "map_nist_sp800_53": "IR-4, IR-5, SI-4",
               "map_nist_ai_rmf": "MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.3.3, A.6.2.6"
             },
             {
               "id": "MTR-BH-04",
@@ -2484,7 +2597,8 @@
               "map_nist_sp800_53": "SC-26, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.7",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI03, ASI10"
+              "map_owasp_agentic_2026": "ASI03, ASI10",
+              "map_iso_42001": "A.6.2.6"
             }
           ]
         },
@@ -2510,7 +2624,8 @@
               "map_nist_sp800_53": "CM-3, CM-2",
               "map_nist_ai_rmf": "MANAGE 3.2, MANAGE 4.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.6.2.6, A.10.3"
             },
             {
               "id": "MTR-DR-02",
@@ -2530,7 +2645,8 @@
               "map_nist_sp800_53": "SA-11, CM-4",
               "map_nist_ai_rmf": "MEASURE 2.3, MEASURE 2.5",
               "map_owasp_llm_2025": "LLM09",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.4, A.6.2.6"
             },
             {
               "id": "MTR-DR-03",
@@ -2550,7 +2666,8 @@
               "map_nist_sp800_53": "CA-7, CM-3",
               "map_nist_ai_rmf": "MEASURE 2.3, MANAGE 2.3",
               "map_owasp_llm_2025": "LLM09",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "9.1, A.6.1.2, A.6.2.4"
             },
             {
               "id": "MTR-DR-04",
@@ -2570,7 +2687,8 @@
               "map_nist_sp800_53": "SI-7, SI-4",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 2.4",
               "map_owasp_llm_2025": "LLM04, LLM08",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "A.6.2.6, A.7.4"
             }
           ]
         },
@@ -2596,7 +2714,8 @@
               "map_nist_sp800_53": "RA-5, SI-2",
               "map_nist_ai_rmf": "MEASURE 2.7, MANAGE 3.1",
               "map_owasp_llm_2025": "LLM03",
-              "map_owasp_agentic_2026": "ASI04"
+              "map_owasp_agentic_2026": "ASI04",
+              "map_iso_42001": "A.4.4, A.6.2.6"
             },
             {
               "id": "MTR-VM-02",
@@ -2616,7 +2735,8 @@
               "map_nist_sp800_53": "PM-16, RA-3",
               "map_nist_ai_rmf": "MEASURE 3.1, MAP 5.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "6.1.2, A.6.2.6"
             }
           ]
         },
@@ -2642,7 +2762,8 @@
               "map_nist_sp800_53": "IR-6, IR-5",
               "map_nist_ai_rmf": "GOVERN 5.1, MEASURE 3.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.3.3, A.8.3"
             },
             {
               "id": "MTR-TS-02",
@@ -2662,7 +2783,8 @@
               "map_nist_sp800_53": "SA-11, CA-8",
               "map_nist_ai_rmf": "MEASURE 2.7, MEASURE 1.1",
               "map_owasp_llm_2025": "LLM01, LLM06",
-              "map_owasp_agentic_2026": "ASI01, ASI02"
+              "map_owasp_agentic_2026": "ASI01, ASI02",
+              "map_iso_42001": "A.6.2.4, A.6.2.6"
             },
             {
               "id": "MTR-TS-03",
@@ -2682,7 +2804,8 @@
               "map_nist_sp800_53": "CA-8, CA-2",
               "map_nist_ai_rmf": "MEASURE 1.3, MEASURE 2.7",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "9.1, A.6.2.4"
             }
           ]
         }
@@ -2715,7 +2838,8 @@
               "map_nist_sp800_53": "IR-8, IR-4, IR-5",
               "map_nist_ai_rmf": "MANAGE 4.1, MANAGE 4.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "8.1, A.8.4"
             },
             {
               "id": "RSP-PL-02",
@@ -2735,7 +2859,8 @@
               "map_nist_sp800_53": "IR-3, IR-2",
               "map_nist_ai_rmf": "MANAGE 4.1, MANAGE 2.4",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI10"
+              "map_owasp_agentic_2026": "ASI10",
+              "map_iso_42001": "7.2, A.8.4"
             }
           ]
         },
@@ -2761,7 +2886,8 @@
               "map_nist_sp800_53": "IR-4, AU-6, AU-3",
               "map_nist_ai_rmf": "MEASURE 2.8, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "10.2, A.6.2.8"
             },
             {
               "id": "RSP-IV-02",
@@ -2781,7 +2907,8 @@
               "map_nist_sp800_53": "IR-4, AU-9, AU-11",
               "map_nist_ai_rmf": "MEASURE 2.8, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.6.2.7, A.6.2.8"
             }
           ]
         },
@@ -2807,7 +2934,8 @@
               "map_nist_sp800_53": "IR-4, AC-2",
               "map_nist_ai_rmf": "MANAGE 2.4, MANAGE 4.1",
               "map_owasp_llm_2025": "LLM06",
-              "map_owasp_agentic_2026": "ASI10, ASI03"
+              "map_owasp_agentic_2026": "ASI10, ASI03",
+              "map_iso_42001": "A.6.2.6, A.8.4"
             },
             {
               "id": "RSP-CN-02",
@@ -2827,7 +2955,8 @@
               "map_nist_sp800_53": "CP-9, CP-10, CM-2",
               "map_nist_ai_rmf": "MANAGE 2.3, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.4.5, A.6.2.7"
             },
             {
               "id": "RSP-CN-03",
@@ -2847,7 +2976,8 @@
               "map_nist_sp800_53": "IR-4, CP-10, SI-7",
               "map_nist_ai_rmf": "MANAGE 2.3, MANAGE 4.1",
               "map_owasp_llm_2025": "LLM04, LLM08",
-              "map_owasp_agentic_2026": "ASI06"
+              "map_owasp_agentic_2026": "ASI06",
+              "map_iso_42001": "10.2, A.7.4"
             },
             {
               "id": "RSP-CN-04",
@@ -2867,7 +2997,8 @@
               "map_nist_sp800_53": "IR-4, CP-10, CA-7",
               "map_nist_ai_rmf": "MANAGE 2.3, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "ASI10, ASI08"
+              "map_owasp_agentic_2026": "ASI10, ASI08",
+              "map_iso_42001": "10.2, A.6.2.6"
             }
           ]
         },
@@ -2893,7 +3024,8 @@
               "map_nist_sp800_53": "CP-2, CP-3, RA-9",
               "map_nist_ai_rmf": "GOVERN 6.2, MANAGE 2.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "8.1, A.4.5"
             },
             {
               "id": "RSP-BC-02",
@@ -2913,7 +3045,8 @@
               "map_nist_sp800_53": "CP-4, CP-2",
               "map_nist_ai_rmf": "GOVERN 6.2, MANAGE 2.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "8.1, A.6.2.4"
             }
           ]
         },
@@ -2939,7 +3072,8 @@
               "map_nist_sp800_53": "IR-6, SR-8",
               "map_nist_ai_rmf": "MANAGE 4.3, GOVERN 4.3",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "A.8.3, A.8.4"
             },
             {
               "id": "RSP-IM-02",
@@ -2959,7 +3093,8 @@
               "map_nist_sp800_53": "IR-4, CA-5",
               "map_nist_ai_rmf": "MANAGE 4.2, MANAGE 4.1",
               "map_owasp_llm_2025": "none",
-              "map_owasp_agentic_2026": "none"
+              "map_owasp_agentic_2026": "none",
+              "map_iso_42001": "10.1, 10.2"
             }
           ]
         }

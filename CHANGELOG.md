@@ -2,6 +2,8 @@
 
 ## v0.1.2 (2026-11-04)
 
+*Mapping added, 2026-11-23.* Every control now carries an ISO/IEC 42001:2023 reference (main-body clause or Annex A control) in the control data, the crosswalk CSV, and the control-level crosswalk in FRAMEWORK.md, with a note on how a 42001-certified organization should read it. Mappings are informative. No control text changed.
+
 *Documentation update, 2026-11-22.* FRAMEWORK.md is reorganized into two parts: Part One lists the 53 New (AI-specific) controls by function, and Part Two lists the 82 Extends controls grouped by the existing practice each one belongs to. The README and site now lead with the same split. No control text, ID, tier, profile, or mapping changed. Prompted by reviewer feedback that the catalog read as 135 controls of equal weight.
 
 A maintenance release during the comment period. No control IDs changed and no controls were removed, so references to earlier IDs remain valid. Changes align the Delegate function with the ten design tenets for agent identity, authentication, and authorization that NIST published in October 2026, and with public comments on those tenets. They also close gaps in how ACTOR protects data that AI systems log, store, and learn from.

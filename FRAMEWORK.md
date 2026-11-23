@@ -607,157 +607,165 @@ Many controls leave a frequency, time limit, or threshold to the organization, b
 
 ## Standards mapping
 
-Mappings are informative. They show topical alignment, not equivalence, and meeting an ACTOR control does not by itself satisfy a mapped requirement. The function-level table gives the overall shape. The control-level crosswalk below it, also published as [controls/actor-crosswalk.csv](controls/actor-crosswalk.csv) and as columns in the control data, maps each control to NIST CSF 2.0 subcategories, NIST SP 800-53 Rev 5 controls, NIST AI RMF 1.0 subcategories, the OWASP Top 10 for LLM Applications (2025), and the OWASP Top 10 for Agentic Applications (2026). "none" in an OWASP column means the control is governance, detection, or response work that does not mitigate a specific listed weakness. Where CSF 2.0 or SP 800-53 has no concept for an AI-specific requirement, such as human approval of agent actions or appeal of automated decisions, the nearest control is given and the AI RMF entry carries the real alignment.
+Mappings are informative. They show topical alignment, not equivalence, and meeting an ACTOR control does not by itself satisfy a mapped requirement. The function-level table gives the overall shape. The control-level crosswalk below it, also published as [controls/actor-crosswalk.csv](controls/actor-crosswalk.csv) and as columns in the control data, maps each control to NIST CSF 2.0 subcategories, NIST SP 800-53 Rev 5 controls, NIST AI RMF 1.0 subcategories, the OWASP Top 10 for LLM Applications (2025), the OWASP Top 10 for Agentic Applications (2026), and ISO/IEC 42001:2023 clauses and Annex A controls. "none" in an OWASP column means the control is governance, detection, or response work that does not mitigate a specific listed weakness. Where CSF 2.0 or SP 800-53 has no concept for an AI-specific requirement, such as human approval of agent actions or appeal of automated decisions, the nearest control is given and the AI RMF entry carries the real alignment.
 
-| Function | NIST CSF 2.0 | NIST AI RMF | OWASP LLM Top 10 (2025) |
-| --- | --- | --- | --- |
-| Govern (GVN) | Govern (GV), including supply chain risk (GV.SC) | Govern | Supports all |
-| Inventory (INV) | Identify (ID.AM asset management) | Map | LLM03 Supply Chain |
-| Delegate (DEL) | Protect (PR.AA identity and access) | Manage | LLM06 Excessive Agency |
-| Harden (HRD) | Protect (PR.PS platform security, PR.DS data security) | Manage | LLM03 Supply Chain, LLM04 Data and Model Poisoning, LLM07 System Prompt Leakage, LLM08 Vector and Embedding Weaknesses |
-| Defend (DEF) | Protect (PR.DS), Detect (DE) | Manage | LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM05 Improper Output Handling, LLM10 Unbounded Consumption |
-| Monitor (MTR) | Detect (DE.CM continuous monitoring) | Measure | LLM01 Prompt Injection, LLM09 Misinformation |
-| Respond (RSP) | Respond (RS), Recover (RC) | Manage | Supports all |
+| Function | NIST CSF 2.0 | NIST AI RMF | OWASP LLM Top 10 (2025) | ISO/IEC 42001:2023 |
+| --- | --- | --- | --- | --- |
+| Govern (GVN) | Govern (GV), including supply chain risk (GV.SC) | Govern | Supports all | Clauses 4 to 6 and 9; A.2 policies, A.3 internal organization, A.10 third parties |
+| Inventory (INV) | Identify (ID.AM asset management) | Map | LLM03 Supply Chain | A.4 resources for AI systems |
+| Delegate (DEL) | Protect (PR.AA identity and access) | Manage | LLM06 Excessive Agency | A.9 use of AI systems, A.6.2.5 deployment |
+| Harden (HRD) | Protect (PR.PS platform security, PR.DS data security) | Manage | LLM03 Supply Chain, LLM04 Data and Model Poisoning, LLM07 System Prompt Leakage, LLM08 Vector and Embedding Weaknesses | A.6 AI system life cycle, A.7 data for AI systems |
+| Defend (DEF) | Protect (PR.DS), Detect (DE) | Manage | LLM01 Prompt Injection, LLM02 Sensitive Information Disclosure, LLM05 Improper Output Handling, LLM10 Unbounded Consumption | A.6.1.3 responsible design and development, A.6.2.6 operation and monitoring |
+| Monitor (MTR) | Detect (DE.CM continuous monitoring) | Measure | LLM01 Prompt Injection, LLM09 Misinformation | Clause 9.1; A.6.2.6 operation and monitoring, A.6.2.8 event logs |
+| Respond (RSP) | Respond (RS), Recover (RC) | Manage | Supports all | Clause 10; A.8.4 communication of incidents |
 
 ### Control-level crosswalk
 
-| ACTOR | NIST CSF 2.0 | SP 800-53 Rev 5 | NIST AI RMF | OWASP LLM 2025 | OWASP Agentic 2026 |
-| --- | --- | --- | --- | --- | --- |
-| GVN-AC-01 | GV.RR-01, GV.OV-01 | PM-2, PM-9 | GOVERN 2.3, GOVERN 2.1 | none | none |
-| GVN-AC-02 | GV.RR-02, ID.AM-01 | CM-8, PM-10 | GOVERN 2.1 | none | none |
-| GVN-AC-03 | GV.RR-02, GV.RM-03 | PM-2, PM-29 | GOVERN 2.1, GOVERN 3.1 | none | none |
-| GVN-AC-04 | GV.OV-03, GV.OV-01 | PM-6, CA-7 | MEASURE 1.1, GOVERN 1.5 | none | none |
-| GVN-AC-05 | ID.IM-01, GV.OV-02 | CA-2, CA-7 | MEASURE 1.3, GOVERN 1.5 | none | none |
-| GVN-PO-01 | GV.PO-01, PR.AT-01 | PL-4, AC-20 | GOVERN 1.2 | LLM02 | none |
-| GVN-PO-02 | GV.PO-01, PR.AA-01 | PL-4, IA-5 | GOVERN 1.2 | none | ASI03 |
-| GVN-PO-03 | GV.PO-02 | PL-1 | GOVERN 1.5, GOVERN 1.2 | none | none |
-| GVN-PO-04 | ID.AM-01, ID.AM-02 | CM-8, PM-5 | GOVERN 1.6 | LLM06 | ASI10 |
-| GVN-RK-01 | ID.RA-04, ID.RA-05 | RA-2, RA-3 | MAP 1.5, MAP 5.1 | none | none |
-| GVN-RK-02 | ID.RA-07, ID.RA-05 | CA-6, RA-3 | MAP 5.1, MANAGE 1.3 | none | none |
-| GVN-RK-03 | ID.RA-07 | CA-5, RA-7 | MANAGE 1.4 | none | none |
-| GVN-RK-04 | GV.RM-02, GV.RM-01 | PM-9, PM-28 | GOVERN 1.3, MAP 1.5 | none | none |
-| GVN-CO-01 | GV.OC-03 | PM-9, PM-28 | GOVERN 1.1 | none | none |
-| GVN-CO-02 | GV.OC-03, GV.OC-02 | PM-9, PM-28 | GOVERN 1.1, MAP 1.1 | none | none |
-| GVN-CO-03 | GV.OC-03, PR.PS-04 | AU-11, CA-7 | GOVERN 1.4 | none | none |
-| GVN-TP-01 | GV.SC-06, GV.SC-04 | SR-6, SA-9 | GOVERN 6.1, MAP 4.1 | LLM03 | none |
-| GVN-TP-02 | GV.SC-05 | SA-4, SA-9 | GOVERN 6.1, MAP 4.1 | LLM03 | none |
-| GVN-TP-03 | GV.SC-07, GV.SC-10 | SR-6, SA-9, CP-2 | GOVERN 6.2, MANAGE 3.1 | LLM03 | none |
-| GVN-TP-04 | GV.SC-07 | SR-4, SR-8 | MAP 4.1, MANAGE 3.1 | LLM03 | none |
-| GVN-WF-01 | PR.AT-01 | AT-2, AT-4 | GOVERN 2.2 | LLM09 | ASI09 |
-| GVN-WF-02 | PR.AT-02 | AT-3, AT-4 | GOVERN 2.2 | none | none |
-| INV-AS-01 | ID.AM-01, ID.AM-02 | CM-8, PM-5 | GOVERN 1.6 | none | none |
-| INV-AS-02 | ID.AM-02, ID.AM-04 | CM-8, SR-4 | GOVERN 1.6 | LLM03 | none |
-| INV-AS-03 | ID.AM-08 | MP-6, SI-12 | GOVERN 1.7 | none | none |
-| INV-AG-01 | ID.AM-01, ID.AM-02 | CM-8, AC-2 | GOVERN 1.6, MANAGE 2.4 | none | ASI10 |
-| INV-AG-02 | ID.AM-02 | CM-8 | GOVERN 1.6 | none | ASI04 |
-| INV-SH-01 | DE.CM-01, DE.CM-09 | CM-8, SI-4, AC-20 | GOVERN 1.6 | LLM02 | ASI10 |
-| INV-SH-02 | PR.AA-01, PR.AA-05 | AC-2, IA-5 | GOVERN 1.6, MEASURE 2.7 | none | ASI03 |
-| INV-DF-01 | ID.AM-03, ID.AM-07 | PL-2, SI-12 | MAP 1.1, GOVERN 1.6 | LLM02 | none |
-| INV-DF-02 | ID.AM-02, ID.AM-03 | CM-8, SR-4 | GOVERN 1.6, MAP 4.1 | LLM03 | ASI04 |
-| DEL-ID-01 | PR.AA-01, PR.AA-03 | IA-9, AC-2, IA-5 | MEASURE 2.7 | none | ASI03 |
-| DEL-ID-02 | PR.AA-01 | IA-5, IA-9, AC-6 | MEASURE 2.7 | LLM07 | ASI03 |
-| DEL-ID-03 | PR.AA-05, PR.PS-01 | CM-7, AC-6 | MEASURE 2.7 | LLM06 | ASI03 |
-| DEL-ID-04 | PR.IR-01 | SC-39, SC-7 | MEASURE 2.7 | LLM06 | ASI03 |
-| DEL-ID-05 | PR.AA-01, PR.AA-02 | IA-9, IA-5, SI-7 | MEASURE 2.7 | none | ASI03, ASI10 |
-| DEL-DG-01 | PR.AA-01, PR.PS-04 | AU-2, AU-3, IA-9 | MEASURE 2.8, MEASURE 2.7 | none | ASI03 |
-| DEL-DG-02 | PR.AA-05 | AC-3, AC-6, CA-2 | MEASURE 2.7 | LLM06 | ASI03 |
-| DEL-DG-03 | PR.AA-03, PR.AA-05 | IA-9, SC-8, AC-6 | MEASURE 2.7 | LLM06, LLM01 | ASI07, ASI08 |
-| DEL-DG-04 | PR.AA-05, PR.PS-05 | CM-11, AC-20, AC-6 | MEASURE 2.7 | none | ASI03 |
-| DEL-DG-05 | PR.AA-05, PR.AA-03 | AU-10, AC-3, IA-9 | MAP 3.5, MEASURE 2.7 | LLM06, LLM01 | ASI01, ASI07 |
-| DEL-LA-01 | PR.AA-05 | AC-6, AC-3 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI03, ASI02 |
-| DEL-LA-02 | PR.AA-05, PR.AA-01 | AC-5, AC-6, AC-2 | MEASURE 2.7 | LLM06 | ASI03, ASI10 |
-| DEL-LA-03 | GV.PO-01, PR.AA-05 | PL-2, AC-6 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI02 |
-| DEL-LA-04 | PR.PS-05, DE.CM-09 | CM-7, SI-4 | MEASURE 2.7, MANAGE 2.4 | LLM06 | ASI10 |
-| DEL-LA-05 | PR.AA-05 | AC-6, AC-5, AC-2 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI03, ASI02 |
-| DEL-AP-01 | PR.AA-05, GV.PO-01 | AC-6, AC-3, CM-7 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI02, ASI08 |
-| DEL-AP-02 | PR.AA-03, PR.AA-05 | AU-10, SC-23, AC-3 | MAP 3.5, MEASURE 2.7 | LLM01, LLM06 | ASI09, ASI01 |
-| DEL-AP-03 | PR.AA-05, DE.CM-03 | AC-6, AU-6, AC-3 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI09 |
-| DEL-AP-04 | GV.OC-03 | PM-22, PM-28 | GOVERN 5.2, MAP 3.5 | none | none |
-| DEL-AP-05 | PR.AA-03, PR.AA-05 | IA-2, IA-11, AU-3 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI09, ASI03 |
-| DEL-LC-01 | PR.AA-05 | AC-2, AC-6 | GOVERN 1.5, MEASURE 2.7 | none | ASI03 |
-| DEL-LC-02 | PR.AA-01, ID.AM-08 | AC-2, PS-4, PS-5 | GOVERN 1.7, MANAGE 2.4 | none | ASI10, ASI03 |
-| HRD-CF-01 | PR.PS-01 | CM-6, CM-2 | MEASURE 2.7, MEASURE 2.10 | LLM02 | none |
-| HRD-CF-02 | PR.AA-01, PR.AA-05, PR.PS-04 | IA-2, CM-5, AU-2 | MEASURE 2.7 | none | ASI03 |
-| HRD-CF-03 | PR.PS-01, DE.CM-09 | CM-6, CA-7 | MEASURE 2.7, MANAGE 4.1 | none | none |
-| HRD-CF-04 | PR.AA-03, PR.IR-01 | IA-2, SC-7, AC-3 | MEASURE 2.7 | LLM10 | none |
-| HRD-CF-05 | PR.PS-01, ID.RA-07 | CM-7, CM-3 | MANAGE 3.1, MAP 4.2 | none | none |
-| HRD-CF-06 | PR.PS-01, PR.PS-05 | CM-6, CM-7, CM-11 | MEASURE 2.7 | LLM01, LLM06 | ASI05, ASI04 |
-| HRD-SC-01 | PR.PS-05, GV.SC-06 | CM-11, CM-7, SR-6 | MAP 4.1, MAP 4.2 | LLM03 | ASI04 |
-| HRD-SC-02 | PR.PS-01, PR.PS-02 | SI-7, CM-14, CM-3 | MANAGE 3.1, MEASURE 2.7 | LLM03, LLM01 | ASI04, ASI01 |
-| HRD-SC-03 | GV.SC-06, PR.PS-02 | SR-4, SR-11, SI-7 | MAP 4.1, MANAGE 3.2 | LLM03, LLM04 | ASI04 |
-| HRD-SC-04 | PR.PS-02, DE.CM-09 | SI-7, SI-3, SC-39 | MEASURE 2.7, MANAGE 3.2 | LLM03 | ASI04, ASI05 |
-| HRD-DP-01 | PR.AA-05, ID.AM-07 | AC-3, AC-16 | MEASURE 2.7, MEASURE 2.10 | LLM02 | none |
-| HRD-DP-02 | PR.AA-05 | AC-3, AC-6 | MEASURE 2.7, MEASURE 2.10 | LLM02, LLM08 | none |
-| HRD-DP-03 | GV.OC-03, ID.RA-05 | RA-8, PT-2 | MEASURE 2.10, GOVERN 1.1 | LLM02 | none |
-| HRD-DP-04 | GV.OC-03, ID.AM-08 | SI-12, AU-11, MP-6 | MEASURE 2.10, GOVERN 1.7 | LLM02 | none |
-| HRD-DP-05 | PR.AA-05 | AC-6, AC-3 | MEASURE 2.10, MEASURE 2.7 | LLM02, LLM08 | none |
-| HRD-DP-06 | PR.DS-02, DE.CM-01 | AC-4, SC-7, SI-4 | MEASURE 2.10 | LLM02 | none |
-| HRD-DP-07 | PR.IR-01, PR.AA-05 | AC-20, SC-7, AC-4 | MEASURE 2.10 | LLM02 | none |
-| HRD-DP-08 | PR.DS-01, PR.AA-05, ID.AM-07 | SC-28, AC-3, SC-4 | MEASURE 2.10, MEASURE 2.7 | LLM08, LLM02 | ASI06 |
-| HRD-DP-09 | PR.AA-05, GV.SC-05 | AC-6, PS-6, PS-7 | MEASURE 2.10, GOVERN 6.1 | LLM02 | none |
-| HRD-DP-10 | PR.DS-10, PR.AA-05 | AC-6, SA-8 | MEASURE 2.10 | LLM02 | none |
-| HRD-PV-01 | GV.SC-06 | SR-4, SA-4 | MAP 4.1, GOVERN 6.1 | LLM03 | ASI04 |
-| HRD-PV-02 | ID.AM-07, GV.OC-03 | SR-4, CM-8 | MAP 4.1, GOVERN 1.6 | LLM04, LLM03 | none |
-| HRD-PV-03 | PR.DS-01, PR.PS-06 | SI-10, SI-7 | MEASURE 2.7, MEASURE 2.1 | LLM04, LLM01 | none |
-| HRD-PV-04 | PR.DS-01, ID.AM-07 | SR-4, SI-7, CM-2 | MEASURE 2.8, MAP 2.3 | LLM04, LLM03 | none |
-| HRD-PV-05 | ID.RA-01, PR.DS-01 | SI-19, SA-11 | MEASURE 2.10 | LLM02 | none |
-| HRD-MP-01 | PR.DS-01, PR.AA-05 | SC-28, AC-3, SC-12 | MEASURE 2.7 | none | none |
-| HRD-MP-02 | ID.RA-01, PR.DS-01 | SA-11, RA-3 | MEASURE 2.10, MEASURE 2.7 | LLM02 | none |
-| HRD-DV-01 | PR.PS-01 | CM-3, CM-2 | MEASURE 2.7, GOVERN 1.4 | none | none |
-| HRD-DV-02 | PR.PS-06, ID.RA-03 | SA-3, SA-11, SA-15, RA-3 | MEASURE 2.7, MAP 5.1 | none | ASI01 to ASI10 |
-| HRD-DV-03 | PR.PS-06, PR.PS-05 | SA-11, SR-3, SA-15 | MEASURE 2.7 | LLM03, LLM05 | ASI04 |
-| HRD-DV-04 | PR.AA-05, PR.PS-06 | IA-5, AC-3, SA-11 | MEASURE 2.7 | LLM07, LLM06 | ASI03 |
-| HRD-DV-05 | PR.AA-03, PR.AA-05 | IA-9, AC-3, AC-6 | MEASURE 2.7 | none | ASI03, ASI07 |
-| DEF-IN-01 | PR.AA-05, PR.PS-01 | AC-6, CM-7, AC-5 | MEASURE 2.7, MANAGE 1.3 | LLM01, LLM06 | ASI01, ASI02 |
-| DEF-IN-02 | PR.PS-06, PR.PS-01 | SI-10, SA-8 | MEASURE 2.7, MANAGE 1.3 | LLM01 | ASI01 |
-| DEF-IN-03 | DE.CM-09, ID.IM-02 | SI-10, SI-4 | MEASURE 2.7, MEASURE 2.13 | LLM01 | ASI01 |
-| DEF-OU-01 | PR.PS-06 | SI-10, SI-15, SA-8 | MEASURE 2.7 | LLM05 | ASI05 |
-| DEF-OU-02 | PR.DS-02, DE.CM-09 | SI-15, AC-4 | MEASURE 2.10, MEASURE 2.7 | LLM02 | none |
-| DEF-OU-03 | GV.PO-01, PR.PS-01 | SI-15, AU-2 | MEASURE 2.6, MANAGE 2.2 | none | none |
-| DEF-OU-04 | PR.PS-01, PR.IR-01, PR.AA-05 | SC-39, SI-10, AC-6 | MANAGE 1.3, MEASURE 2.7 | LLM05, LLM06 | ASI05 |
-| DEF-OU-05 | DE.CM-09, GV.PO-01 | SI-10, SI-4, AU-2 | MEASURE 2.7, MEASURE 2.6 | LLM07, LLM01 | none |
-| DEF-TL-01 | PR.IR-01 | SC-7, AC-4, CM-7 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI02 |
-| DEF-TL-02 | PR.IR-04, PR.PS-01 | SC-5, SC-6 | MEASURE 2.7, MANAGE 2.2 | LLM10 | ASI08 |
-| DEF-TL-03 | PR.AA-05, PR.PS-01 | AC-3, AC-6 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI02, ASI03 |
-| DEF-TL-04 | PR.AA-03, PR.IR-04, DE.CM-09 | IA-8, SC-5, SI-4 | MEASURE 2.7, MEASURE 2.4 | LLM10 | none |
-| DEF-TL-05 | PR.IR-01, PR.AA-05, PR.PS-01 | SC-39, AC-6, CM-7 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI05 |
-| DEF-TL-06 | PR.PS-01, RS.MI-01, ID.IM-02 | SI-17, SC-24, IR-4 | MANAGE 2.4, MANAGE 2.3 | LLM06, LLM10 | ASI10, ASI08 |
-| DEF-TL-07 | PR.AA-05 | AC-3, AC-24 | MANAGE 1.3, MEASURE 2.7 | LLM01, LLM06 | ASI01, ASI03 |
-| DEF-PS-01 | PR.AA-05, PR.DS-01 | AC-3, CM-5, AU-2 | MEASURE 2.7, MAP 2.3 | LLM04, LLM08 | ASI06 |
-| DEF-PS-02 | ID.AM-07, PR.DS-01 | AC-16, SR-4 | MAP 2.3, MEASURE 2.7 | LLM08, LLM04 | ASI06 |
-| DEF-PS-03 | PR.AA-05, PR.DS-01 | AC-3, SI-10 | MEASURE 2.7, MEASURE 2.10 | LLM01 | ASI06 |
-| DEF-PS-04 | PR.DS-01, DE.AE-02 | SI-7, SI-10 | MEASURE 2.7, MEASURE 3.3 | LLM04 | none |
-| MTR-LG-01 | PR.PS-04, DE.CM-09 | AU-2, AU-11, AU-12 | MEASURE 2.8, MANAGE 4.1 | none | none |
-| MTR-LG-02 | PR.PS-04, PR.DS-01 | AU-2, AU-9 | MEASURE 2.8, MEASURE 2.10 | none | none |
-| MTR-LG-03 | DE.AE-03, PR.PS-04 | AU-6, SI-4 | MEASURE 2.4, MANAGE 4.1 | none | none |
-| MTR-LG-04 | PR.PS-04, PR.AA-01 | AU-3, AU-10, AU-12 | MEASURE 2.8 | none | ASI03, ASI07 |
-| MTR-LG-05 | PR.PS-04, PR.AA-05 | AU-9, AU-10, AC-6 | MEASURE 2.7, MEASURE 2.8 | none | ASI10, ASI03 |
-| MTR-LG-06 | PR.DS-01, PR.PS-04 | AU-11, SI-12, AU-9 | MEASURE 2.10 | LLM02 | none |
-| MTR-BH-01 | DE.CM-09, DE.AE-02 | SI-4, AU-6 | MEASURE 2.4, MANAGE 4.1 | LLM01 | ASI01, ASI10 |
-| MTR-BH-02 | DE.CM-09, DE.CM-03 | SI-4, AU-6 | MEASURE 2.4, MEASURE 3.1 | LLM06 | ASI10, ASI02 |
-| MTR-BH-03 | DE.AE-06, RS.MA-02 | IR-4, IR-5, SI-4 | MANAGE 4.1 | none | none |
-| MTR-BH-04 | DE.CM-09, DE.AE-02 | SC-26, SI-4 | MEASURE 2.7 | LLM06 | ASI03, ASI10 |
-| MTR-DR-01 | ID.RA-07, PR.PS-02 | CM-3, CM-2 | MANAGE 3.2, MANAGE 4.1 | LLM03 | ASI04 |
-| MTR-DR-02 | ID.IM-02, ID.RA-07 | SA-11, CM-4 | MEASURE 2.3, MEASURE 2.5 | LLM09 | none |
-| MTR-DR-03 | ID.IM-02, PR.PS-01 | CA-7, CM-3 | MEASURE 2.3, MANAGE 2.3 | LLM09 | none |
-| MTR-DR-04 | DE.CM-09, PR.DS-01 | SI-7, SI-4 | MEASURE 2.7, MEASURE 2.4 | LLM04, LLM08 | ASI06 |
-| MTR-VM-01 | ID.RA-01, PR.PS-02 | RA-5, SI-2 | MEASURE 2.7, MANAGE 3.1 | LLM03 | ASI04 |
-| MTR-VM-02 | ID.RA-02, ID.RA-03 | PM-16, RA-3 | MEASURE 3.1, MAP 5.1 | none | none |
-| MTR-TS-01 | ID.RA-08, RS.MA-02 | IR-6, IR-5 | GOVERN 5.1, MEASURE 3.3 | none | none |
-| MTR-TS-02 | ID.IM-02, PR.PS-06 | SA-11, CA-8 | MEASURE 2.7, MEASURE 1.1 | LLM01, LLM06 | ASI01, ASI02 |
-| MTR-TS-03 | ID.IM-02, ID.RA-01 | CA-8, CA-2 | MEASURE 1.3, MEASURE 2.7 | none | none |
-| RSP-PL-01 | ID.IM-04, RS.MA-03, DE.AE-08 | IR-8, IR-4, IR-5 | MANAGE 4.1, MANAGE 4.3 | none | none |
-| RSP-PL-02 | ID.IM-02 | IR-3, IR-2 | MANAGE 4.1, MANAGE 2.4 | none | ASI10 |
-| RSP-IV-01 | RS.AN-03, PR.PS-04 | IR-4, AU-6, AU-3 | MEASURE 2.8, MANAGE 4.1 | none | none |
-| RSP-IV-02 | RS.AN-07, RS.AN-06 | IR-4, AU-9, AU-11 | MEASURE 2.8, MANAGE 4.1 | none | none |
-| RSP-CN-01 | RS.MI-01, RS.MI-02, ID.IM-04 | IR-4, AC-2 | MANAGE 2.4, MANAGE 4.1 | LLM06 | ASI10, ASI03 |
-| RSP-CN-02 | PR.DS-11, RC.RP-01 | CP-9, CP-10, CM-2 | MANAGE 2.3, MANAGE 4.1 | none | none |
-| RSP-CN-03 | RS.MI-02, RC.RP-02 | IR-4, CP-10, SI-7 | MANAGE 2.3, MANAGE 4.1 | LLM04, LLM08 | ASI06 |
-| RSP-CN-04 | RC.RP-05, RC.RP-04 | IR-4, CP-10, CA-7 | MANAGE 2.3, MANAGE 4.1 | none | ASI10, ASI08 |
-| RSP-BC-01 | GV.OC-04, ID.AM-05, PR.IR-03 | CP-2, CP-3, RA-9 | GOVERN 6.2, MANAGE 2.3 | none | none |
-| RSP-BC-02 | ID.IM-02, PR.IR-03 | CP-4, CP-2 | GOVERN 6.2, MANAGE 2.3 | none | none |
-| RSP-IM-01 | RS.CO-02, GV.OC-03 | IR-6, SR-8 | MANAGE 4.3, GOVERN 4.3 | none | none |
-| RSP-IM-02 | ID.IM-03, ID.IM-02 | IR-4, CA-5 | MANAGE 4.2, MANAGE 4.1 | none | none |
+| ACTOR | NIST CSF 2.0 | SP 800-53 Rev 5 | NIST AI RMF | OWASP LLM 2025 | OWASP Agentic 2026 | ISO/IEC 42001 |
+| --- | --- | --- | --- | --- | --- | --- |
+| GVN-AC-01 | GV.RR-01, GV.OV-01 | PM-2, PM-9 | GOVERN 2.3, GOVERN 2.1 | none | none | 5.1, 5.3, A.3.2 |
+| GVN-AC-02 | GV.RR-02, ID.AM-01 | CM-8, PM-10 | GOVERN 2.1 | none | none | 5.3, A.3.2, A.10.2 |
+| GVN-AC-03 | GV.RR-02, GV.RM-03 | PM-2, PM-29 | GOVERN 2.1, GOVERN 3.1 | none | none | 5.3, A.3.2 |
+| GVN-AC-04 | GV.OV-03, GV.OV-01 | PM-6, CA-7 | MEASURE 1.1, GOVERN 1.5 | none | none | 6.2, 9.1 |
+| GVN-AC-05 | ID.IM-01, GV.OV-02 | CA-2, CA-7 | MEASURE 1.3, GOVERN 1.5 | none | none | 9.2, 9.3 |
+| GVN-PO-01 | GV.PO-01, PR.AT-01 | PL-4, AC-20 | GOVERN 1.2 | LLM02 | none | 5.2, A.2.2, A.9.2 |
+| GVN-PO-02 | GV.PO-01, PR.AA-01 | PL-4, IA-5 | GOVERN 1.2 | none | ASI03 | A.2.2, A.9.2 |
+| GVN-PO-03 | GV.PO-02 | PL-1 | GOVERN 1.5, GOVERN 1.2 | none | none | A.2.4, 9.3 |
+| GVN-PO-04 | ID.AM-01, ID.AM-02 | CM-8, PM-5 | GOVERN 1.6 | LLM06 | ASI10 | A.9.4, A.6.2.6 |
+| GVN-RK-01 | ID.RA-04, ID.RA-05 | RA-2, RA-3 | MAP 1.5, MAP 5.1 | none | none | 6.1.2, 8.2 |
+| GVN-RK-02 | ID.RA-07, ID.RA-05 | CA-6, RA-3 | MAP 5.1, MANAGE 1.3 | none | none | 6.1.4, 8.4, A.6.2.5 |
+| GVN-RK-03 | ID.RA-07 | CA-5, RA-7 | MANAGE 1.4 | none | none | 6.1.3, 8.3 |
+| GVN-RK-04 | GV.RM-02, GV.RM-01 | PM-9, PM-28 | GOVERN 1.3, MAP 1.5 | none | none | 5.1, 6.1.2, 6.2 |
+| GVN-CO-01 | GV.OC-03 | PM-9, PM-28 | GOVERN 1.1 | none | none | 4.1, 4.2, A.2.3 |
+| GVN-CO-02 | GV.OC-03, GV.OC-02 | PM-9, PM-28 | GOVERN 1.1, MAP 1.1 | none | none | 4.1, 4.2, A.10.2 |
+| GVN-CO-03 | GV.OC-03, PR.PS-04 | AU-11, CA-7 | GOVERN 1.4 | none | none | 7.5, 9.1 |
+| GVN-TP-01 | GV.SC-06, GV.SC-04 | SR-6, SA-9 | GOVERN 6.1, MAP 4.1 | LLM03 | none | 8.1, A.10.3 |
+| GVN-TP-02 | GV.SC-05 | SA-4, SA-9 | GOVERN 6.1, MAP 4.1 | LLM03 | none | A.10.2, A.10.3 |
+| GVN-TP-03 | GV.SC-07, GV.SC-10 | SR-6, SA-9, CP-2 | GOVERN 6.2, MANAGE 3.1 | LLM03 | none | 9.1, A.10.3 |
+| GVN-TP-04 | GV.SC-07 | SR-4, SR-8 | MAP 4.1, MANAGE 3.1 | LLM03 | none | A.4.2, A.10.3 |
+| GVN-WF-01 | PR.AT-01 | AT-2, AT-4 | GOVERN 2.2 | LLM09 | ASI09 | 7.2, 7.3, A.4.6 |
+| GVN-WF-02 | PR.AT-02 | AT-3, AT-4 | GOVERN 2.2 | none | none | 7.2, A.4.6 |
+| INV-AS-01 | ID.AM-01, ID.AM-02 | CM-8, PM-5 | GOVERN 1.6 | none | none | 4.3, A.4.2, A.4.5 |
+| INV-AS-02 | ID.AM-02, ID.AM-04 | CM-8, SR-4 | GOVERN 1.6 | LLM03 | none | A.4.2, A.6.2.7 |
+| INV-AS-03 | ID.AM-08 | MP-6, SI-12 | GOVERN 1.7 | none | none | A.4.5, A.6.2.6 |
+| INV-AG-01 | ID.AM-01, ID.AM-02 | CM-8, AC-2 | GOVERN 1.6, MANAGE 2.4 | none | ASI10 | A.3.2, A.4.2, A.9.4 |
+| INV-AG-02 | ID.AM-02 | CM-8 | GOVERN 1.6 | none | ASI04 | A.4.2, A.4.4 |
+| INV-SH-01 | DE.CM-01, DE.CM-09 | CM-8, SI-4, AC-20 | GOVERN 1.6 | LLM02 | ASI10 | A.4.2, A.9.2 |
+| INV-SH-02 | PR.AA-01, PR.AA-05 | AC-2, IA-5 | GOVERN 1.6, MEASURE 2.7 | none | ASI03 | A.4.2, A.9.2 |
+| INV-DF-01 | ID.AM-03, ID.AM-07 | PL-2, SI-12 | MAP 1.1, GOVERN 1.6 | LLM02 | none | A.4.3, A.7.2 |
+| INV-DF-02 | ID.AM-02, ID.AM-03 | CM-8, SR-4 | GOVERN 1.6, MAP 4.1 | LLM03 | ASI04 | A.4.4, A.6.2.7 |
+| DEL-ID-01 | PR.AA-01, PR.AA-03 | IA-9, AC-2, IA-5 | MEASURE 2.7 | none | ASI03 | A.6.2.5, A.9.2 |
+| DEL-ID-02 | PR.AA-01 | IA-5, IA-9, AC-6 | MEASURE 2.7 | LLM07 | ASI03 | A.6.2.5, A.9.2 |
+| DEL-ID-03 | PR.AA-05, PR.PS-01 | CM-7, AC-6 | MEASURE 2.7 | LLM06 | ASI03 | A.9.2, A.9.4 |
+| DEL-ID-04 | PR.IR-01 | SC-39, SC-7 | MEASURE 2.7 | LLM06 | ASI03 | A.6.2.5, A.9.2 |
+| DEL-ID-05 | PR.AA-01, PR.AA-02 | IA-9, IA-5, SI-7 | MEASURE 2.7 | none | ASI03, ASI10 | A.6.1.3, A.6.2.5 |
+| DEL-DG-01 | PR.AA-01, PR.PS-04 | AU-2, AU-3, IA-9 | MEASURE 2.8, MEASURE 2.7 | none | ASI03 | A.6.2.8, A.9.2 |
+| DEL-DG-02 | PR.AA-05 | AC-3, AC-6, CA-2 | MEASURE 2.7 | LLM06 | ASI03 | A.9.2, A.9.4 |
+| DEL-DG-03 | PR.AA-03, PR.AA-05 | IA-9, SC-8, AC-6 | MEASURE 2.7 | LLM06, LLM01 | ASI07, ASI08 | A.6.1.3, A.6.2.5 |
+| DEL-DG-04 | PR.AA-05, PR.PS-05 | CM-11, AC-20, AC-6 | MEASURE 2.7 | none | ASI03 | A.9.2, A.10.2 |
+| DEL-DG-05 | PR.AA-05, PR.AA-03 | AU-10, AC-3, IA-9 | MAP 3.5, MEASURE 2.7 | LLM06, LLM01 | ASI01, ASI07 | A.6.1.3, A.9.4 |
+| DEL-LA-01 | PR.AA-05 | AC-6, AC-3 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI03, ASI02 | A.9.2, A.9.4 |
+| DEL-LA-02 | PR.AA-05, PR.AA-01 | AC-5, AC-6, AC-2 | MEASURE 2.7 | LLM06 | ASI03, ASI10 | A.6.2.5, A.9.2 |
+| DEL-LA-03 | GV.PO-01, PR.AA-05 | PL-2, AC-6 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI02 | A.6.2.2, A.9.4 |
+| DEL-LA-04 | PR.PS-05, DE.CM-09 | CM-7, SI-4 | MEASURE 2.7, MANAGE 2.4 | LLM06 | ASI10 | A.6.2.6, A.9.2 |
+| DEL-LA-05 | PR.AA-05 | AC-6, AC-5, AC-2 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI03, ASI02 | A.3.2, A.9.2 |
+| DEL-AP-01 | PR.AA-05, GV.PO-01 | AC-6, AC-3, CM-7 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI02, ASI08 | A.5.4, A.6.2.6, A.9.2 |
+| DEL-AP-02 | PR.AA-03, PR.AA-05 | AU-10, SC-23, AC-3 | MAP 3.5, MEASURE 2.7 | LLM01, LLM06 | ASI09, ASI01 | A.6.2.6, A.9.2 |
+| DEL-AP-03 | PR.AA-05, DE.CM-03 | AC-6, AU-6, AC-3 | MAP 3.5, GOVERN 3.2 | LLM06 | ASI09 | A.9.2 |
+| DEL-AP-04 | GV.OC-03 | PM-22, PM-28 | GOVERN 5.2, MAP 3.5 | none | none | A.5.4, A.8.2, A.9.3 |
+| DEL-AP-05 | PR.AA-03, PR.AA-05 | IA-2, IA-11, AU-3 | MEASURE 2.7, MAP 3.5 | LLM06 | ASI09, ASI03 | A.9.2 |
+| DEL-LC-01 | PR.AA-05 | AC-2, AC-6 | GOVERN 1.5, MEASURE 2.7 | none | ASI03 | 9.1, A.9.2 |
+| DEL-LC-02 | PR.AA-01, ID.AM-08 | AC-2, PS-4, PS-5 | GOVERN 1.7, MANAGE 2.4 | none | ASI10, ASI03 | A.4.6, A.9.2 |
+| HRD-CF-01 | PR.PS-01 | CM-6, CM-2 | MEASURE 2.7, MEASURE 2.10 | LLM02 | none | A.6.2.5, A.6.2.7 |
+| HRD-CF-02 | PR.AA-01, PR.AA-05, PR.PS-04 | IA-2, CM-5, AU-2 | MEASURE 2.7 | none | ASI03 | A.6.2.5, A.9.2 |
+| HRD-CF-03 | PR.PS-01, DE.CM-09 | CM-6, CA-7 | MEASURE 2.7, MANAGE 4.1 | none | none | 9.1, A.6.2.6 |
+| HRD-CF-04 | PR.AA-03, PR.IR-01 | IA-2, SC-7, AC-3 | MEASURE 2.7 | LLM10 | none | A.4.5, A.6.2.5 |
+| HRD-CF-05 | PR.PS-01, ID.RA-07 | CM-7, CM-3 | MANAGE 3.1, MAP 4.2 | none | none | A.6.2.5, A.6.2.6 |
+| HRD-CF-06 | PR.PS-01, PR.PS-05 | CM-6, CM-7, CM-11 | MEASURE 2.7 | LLM01, LLM06 | ASI05, ASI04 | A.6.2.5, A.9.2 |
+| HRD-SC-01 | PR.PS-05, GV.SC-06 | CM-11, CM-7, SR-6 | MAP 4.1, MAP 4.2 | LLM03 | ASI04 | A.4.4, A.10.3 |
+| HRD-SC-02 | PR.PS-01, PR.PS-02 | SI-7, CM-14, CM-3 | MANAGE 3.1, MEASURE 2.7 | LLM03, LLM01 | ASI04, ASI01 | A.4.4, A.6.2.5 |
+| HRD-SC-03 | GV.SC-06, PR.PS-02 | SR-4, SR-11, SI-7 | MAP 4.1, MANAGE 3.2 | LLM03, LLM04 | ASI04 | A.7.3, A.7.5, A.10.3 |
+| HRD-SC-04 | PR.PS-02, DE.CM-09 | SI-7, SI-3, SC-39 | MEASURE 2.7, MANAGE 3.2 | LLM03 | ASI04, ASI05 | A.4.4, A.7.5 |
+| HRD-DP-01 | PR.AA-05, ID.AM-07 | AC-3, AC-16 | MEASURE 2.7, MEASURE 2.10 | LLM02 | none | A.4.3, A.7.2 |
+| HRD-DP-02 | PR.AA-05 | AC-3, AC-6 | MEASURE 2.7, MEASURE 2.10 | LLM02, LLM08 | none | A.4.3, A.9.2 |
+| HRD-DP-03 | GV.OC-03, ID.RA-05 | RA-8, PT-2 | MEASURE 2.10, GOVERN 1.1 | LLM02 | none | 6.1.4, A.5.2, A.5.4 |
+| HRD-DP-04 | GV.OC-03, ID.AM-08 | SI-12, AU-11, MP-6 | MEASURE 2.10, GOVERN 1.7 | LLM02 | none | 7.5, A.4.3, A.6.2.8 |
+| HRD-DP-05 | PR.AA-05 | AC-6, AC-3 | MEASURE 2.10, MEASURE 2.7 | LLM02, LLM08 | none | A.4.3, A.6.2.5 |
+| HRD-DP-06 | PR.DS-02, DE.CM-01 | AC-4, SC-7, SI-4 | MEASURE 2.10 | LLM02 | none | A.4.3, A.9.2 |
+| HRD-DP-07 | PR.IR-01, PR.AA-05 | AC-20, SC-7, AC-4 | MEASURE 2.10 | LLM02 | none | A.4.5, A.9.2 |
+| HRD-DP-08 | PR.DS-01, PR.AA-05, ID.AM-07 | SC-28, AC-3, SC-4 | MEASURE 2.10, MEASURE 2.7 | LLM08, LLM02 | ASI06 | A.4.3, A.7.2 |
+| HRD-DP-09 | PR.AA-05, GV.SC-05 | AC-6, PS-6, PS-7 | MEASURE 2.10, GOVERN 6.1 | LLM02 | none | A.4.6, A.7.6 |
+| HRD-DP-10 | PR.DS-10, PR.AA-05 | AC-6, SA-8 | MEASURE 2.10 | LLM02 | none | A.6.2.2, A.7.2 |
+| HRD-PV-01 | GV.SC-06 | SR-4, SA-4 | MAP 4.1, GOVERN 6.1 | LLM03 | ASI04 | A.7.5, A.8.5, A.10.3 |
+| HRD-PV-02 | ID.AM-07, GV.OC-03 | SR-4, CM-8 | MAP 4.1, GOVERN 1.6 | LLM04, LLM03 | none | A.7.3, A.7.5 |
+| HRD-PV-03 | PR.DS-01, PR.PS-06 | SI-10, SI-7 | MEASURE 2.7, MEASURE 2.1 | LLM04, LLM01 | none | A.7.3, A.7.4 |
+| HRD-PV-04 | PR.DS-01, ID.AM-07 | SR-4, SI-7, CM-2 | MEASURE 2.8, MAP 2.3 | LLM04, LLM03 | none | A.7.5, A.7.6 |
+| HRD-PV-05 | ID.RA-01, PR.DS-01 | SI-19, SA-11 | MEASURE 2.10 | LLM02 | none | A.7.4, A.7.6 |
+| HRD-MP-01 | PR.DS-01, PR.AA-05 | SC-28, AC-3, SC-12 | MEASURE 2.7 | none | none | A.4.5, A.6.2.5 |
+| HRD-MP-02 | ID.RA-01, PR.DS-01 | SA-11, RA-3 | MEASURE 2.10, MEASURE 2.7 | LLM02 | none | A.6.2.4, A.7.2 |
+| HRD-DV-01 | PR.PS-01 | CM-3, CM-2 | MEASURE 2.7, GOVERN 1.4 | none | none | A.6.2.3, A.6.2.7 |
+| HRD-DV-02 | PR.PS-06, ID.RA-03 | SA-3, SA-11, SA-15, RA-3 | MEASURE 2.7, MAP 5.1 | none | ASI01 to ASI10 | A.6.1.3, A.6.2.2, A.6.2.4 |
+| HRD-DV-03 | PR.PS-06, PR.PS-05 | SA-11, SR-3, SA-15 | MEASURE 2.7 | LLM03, LLM05 | ASI04 | A.6.1.3, A.6.2.4 |
+| HRD-DV-04 | PR.AA-05, PR.PS-06 | IA-5, AC-3, SA-11 | MEASURE 2.7 | LLM07, LLM06 | ASI03 | A.6.1.3, A.6.2.3 |
+| HRD-DV-05 | PR.AA-03, PR.AA-05 | IA-9, AC-3, AC-6 | MEASURE 2.7 | none | ASI03, ASI07 | A.6.1.3, A.6.2.5 |
+| DEF-IN-01 | PR.AA-05, PR.PS-01 | AC-6, CM-7, AC-5 | MEASURE 2.7, MANAGE 1.3 | LLM01, LLM06 | ASI01, ASI02 | A.6.1.3, A.9.4 |
+| DEF-IN-02 | PR.PS-06, PR.PS-01 | SI-10, SA-8 | MEASURE 2.7, MANAGE 1.3 | LLM01 | ASI01 | A.6.1.3, A.6.2.2 |
+| DEF-IN-03 | DE.CM-09, ID.IM-02 | SI-10, SI-4 | MEASURE 2.7, MEASURE 2.13 | LLM01 | ASI01 | A.6.1.3, A.6.2.6 |
+| DEF-OU-01 | PR.PS-06 | SI-10, SI-15, SA-8 | MEASURE 2.7 | LLM05 | ASI05 | A.6.1.3, A.6.2.4 |
+| DEF-OU-02 | PR.DS-02, DE.CM-09 | SI-15, AC-4 | MEASURE 2.10, MEASURE 2.7 | LLM02 | none | A.4.3, A.6.2.6 |
+| DEF-OU-03 | GV.PO-01, PR.PS-01 | SI-15, AU-2 | MEASURE 2.6, MANAGE 2.2 | none | none | A.5.4, A.6.2.6, A.9.3 |
+| DEF-OU-04 | PR.PS-01, PR.IR-01, PR.AA-05 | SC-39, SI-10, AC-6 | MANAGE 1.3, MEASURE 2.7 | LLM05, LLM06 | ASI05 | A.6.1.3, A.6.2.5 |
+| DEF-OU-05 | DE.CM-09, GV.PO-01 | SI-10, SI-4, AU-2 | MEASURE 2.7, MEASURE 2.6 | LLM07, LLM01 | none | A.6.2.6, A.9.3 |
+| DEF-TL-01 | PR.IR-01 | SC-7, AC-4, CM-7 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI02 | A.4.5, A.6.2.5 |
+| DEF-TL-02 | PR.IR-04, PR.PS-01 | SC-5, SC-6 | MEASURE 2.7, MANAGE 2.2 | LLM10 | ASI08 | A.4.5, A.6.2.6 |
+| DEF-TL-03 | PR.AA-05, PR.PS-01 | AC-3, AC-6 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI02, ASI03 | A.6.1.3, A.6.2.6 |
+| DEF-TL-04 | PR.AA-03, PR.IR-04, DE.CM-09 | IA-8, SC-5, SI-4 | MEASURE 2.7, MEASURE 2.4 | LLM10 | none | A.6.2.6, A.10.4 |
+| DEF-TL-05 | PR.IR-01, PR.AA-05, PR.PS-01 | SC-39, AC-6, CM-7 | MEASURE 2.7, MANAGE 1.3 | LLM06 | ASI05 | A.4.5, A.6.2.5 |
+| DEF-TL-06 | PR.PS-01, RS.MI-01, ID.IM-02 | SI-17, SC-24, IR-4 | MANAGE 2.4, MANAGE 2.3 | LLM06, LLM10 | ASI10, ASI08 | A.6.2.6, A.9.2 |
+| DEF-TL-07 | PR.AA-05 | AC-3, AC-24 | MANAGE 1.3, MEASURE 2.7 | LLM01, LLM06 | ASI01, ASI03 | A.6.1.3, A.9.2 |
+| DEF-PS-01 | PR.AA-05, PR.DS-01 | AC-3, CM-5, AU-2 | MEASURE 2.7, MAP 2.3 | LLM04, LLM08 | ASI06 | A.4.3, A.7.3 |
+| DEF-PS-02 | ID.AM-07, PR.DS-01 | AC-16, SR-4 | MAP 2.3, MEASURE 2.7 | LLM08, LLM04 | ASI06 | A.7.3, A.7.5 |
+| DEF-PS-03 | PR.AA-05, PR.DS-01 | AC-3, SI-10 | MEASURE 2.7, MEASURE 2.10 | LLM01 | ASI06 | A.4.3, A.9.2 |
+| DEF-PS-04 | PR.DS-01, DE.AE-02 | SI-7, SI-10 | MEASURE 2.7, MEASURE 3.3 | LLM04 | none | A.7.2, A.7.4 |
+| MTR-LG-01 | PR.PS-04, DE.CM-09 | AU-2, AU-11, AU-12 | MEASURE 2.8, MANAGE 4.1 | none | none | A.6.2.8 |
+| MTR-LG-02 | PR.PS-04, PR.DS-01 | AU-2, AU-9 | MEASURE 2.8, MEASURE 2.10 | none | none | A.4.3, A.6.2.8 |
+| MTR-LG-03 | DE.AE-03, PR.PS-04 | AU-6, SI-4 | MEASURE 2.4, MANAGE 4.1 | none | none | A.6.2.6, A.6.2.8 |
+| MTR-LG-04 | PR.PS-04, PR.AA-01 | AU-3, AU-10, AU-12 | MEASURE 2.8 | none | ASI03, ASI07 | A.6.2.3, A.6.2.8 |
+| MTR-LG-05 | PR.PS-04, PR.AA-05 | AU-9, AU-10, AC-6 | MEASURE 2.7, MEASURE 2.8 | none | ASI10, ASI03 | A.6.2.8 |
+| MTR-LG-06 | PR.DS-01, PR.PS-04 | AU-11, SI-12, AU-9 | MEASURE 2.10 | LLM02 | none | A.4.3, A.6.2.8 |
+| MTR-BH-01 | DE.CM-09, DE.AE-02 | SI-4, AU-6 | MEASURE 2.4, MANAGE 4.1 | LLM01 | ASI01, ASI10 | 9.1, A.6.2.6 |
+| MTR-BH-02 | DE.CM-09, DE.CM-03 | SI-4, AU-6 | MEASURE 2.4, MEASURE 3.1 | LLM06 | ASI10, ASI02 | A.6.2.6, A.9.4 |
+| MTR-BH-03 | DE.AE-06, RS.MA-02 | IR-4, IR-5, SI-4 | MANAGE 4.1 | none | none | A.3.3, A.6.2.6 |
+| MTR-BH-04 | DE.CM-09, DE.AE-02 | SC-26, SI-4 | MEASURE 2.7 | LLM06 | ASI03, ASI10 | A.6.2.6 |
+| MTR-DR-01 | ID.RA-07, PR.PS-02 | CM-3, CM-2 | MANAGE 3.2, MANAGE 4.1 | LLM03 | ASI04 | A.6.2.6, A.10.3 |
+| MTR-DR-02 | ID.IM-02, ID.RA-07 | SA-11, CM-4 | MEASURE 2.3, MEASURE 2.5 | LLM09 | none | A.6.2.4, A.6.2.6 |
+| MTR-DR-03 | ID.IM-02, PR.PS-01 | CA-7, CM-3 | MEASURE 2.3, MANAGE 2.3 | LLM09 | none | 9.1, A.6.1.2, A.6.2.4 |
+| MTR-DR-04 | DE.CM-09, PR.DS-01 | SI-7, SI-4 | MEASURE 2.7, MEASURE 2.4 | LLM04, LLM08 | ASI06 | A.6.2.6, A.7.4 |
+| MTR-VM-01 | ID.RA-01, PR.PS-02 | RA-5, SI-2 | MEASURE 2.7, MANAGE 3.1 | LLM03 | ASI04 | A.4.4, A.6.2.6 |
+| MTR-VM-02 | ID.RA-02, ID.RA-03 | PM-16, RA-3 | MEASURE 3.1, MAP 5.1 | none | none | 6.1.2, A.6.2.6 |
+| MTR-TS-01 | ID.RA-08, RS.MA-02 | IR-6, IR-5 | GOVERN 5.1, MEASURE 3.3 | none | none | A.3.3, A.8.3 |
+| MTR-TS-02 | ID.IM-02, PR.PS-06 | SA-11, CA-8 | MEASURE 2.7, MEASURE 1.1 | LLM01, LLM06 | ASI01, ASI02 | A.6.2.4, A.6.2.6 |
+| MTR-TS-03 | ID.IM-02, ID.RA-01 | CA-8, CA-2 | MEASURE 1.3, MEASURE 2.7 | none | none | 9.1, A.6.2.4 |
+| RSP-PL-01 | ID.IM-04, RS.MA-03, DE.AE-08 | IR-8, IR-4, IR-5 | MANAGE 4.1, MANAGE 4.3 | none | none | 8.1, A.8.4 |
+| RSP-PL-02 | ID.IM-02 | IR-3, IR-2 | MANAGE 4.1, MANAGE 2.4 | none | ASI10 | 7.2, A.8.4 |
+| RSP-IV-01 | RS.AN-03, PR.PS-04 | IR-4, AU-6, AU-3 | MEASURE 2.8, MANAGE 4.1 | none | none | 10.2, A.6.2.8 |
+| RSP-IV-02 | RS.AN-07, RS.AN-06 | IR-4, AU-9, AU-11 | MEASURE 2.8, MANAGE 4.1 | none | none | A.6.2.7, A.6.2.8 |
+| RSP-CN-01 | RS.MI-01, RS.MI-02, ID.IM-04 | IR-4, AC-2 | MANAGE 2.4, MANAGE 4.1 | LLM06 | ASI10, ASI03 | A.6.2.6, A.8.4 |
+| RSP-CN-02 | PR.DS-11, RC.RP-01 | CP-9, CP-10, CM-2 | MANAGE 2.3, MANAGE 4.1 | none | none | A.4.5, A.6.2.7 |
+| RSP-CN-03 | RS.MI-02, RC.RP-02 | IR-4, CP-10, SI-7 | MANAGE 2.3, MANAGE 4.1 | LLM04, LLM08 | ASI06 | 10.2, A.7.4 |
+| RSP-CN-04 | RC.RP-05, RC.RP-04 | IR-4, CP-10, CA-7 | MANAGE 2.3, MANAGE 4.1 | none | ASI10, ASI08 | 10.2, A.6.2.6 |
+| RSP-BC-01 | GV.OC-04, ID.AM-05, PR.IR-03 | CP-2, CP-3, RA-9 | GOVERN 6.2, MANAGE 2.3 | none | none | 8.1, A.4.5 |
+| RSP-BC-02 | ID.IM-02, PR.IR-03 | CP-4, CP-2 | GOVERN 6.2, MANAGE 2.3 | none | none | 8.1, A.6.2.4 |
+| RSP-IM-01 | RS.CO-02, GV.OC-03 | IR-6, SR-8 | MANAGE 4.3, GOVERN 4.3 | none | none | A.8.3, A.8.4 |
+| RSP-IM-02 | ID.IM-03, ID.IM-02 | IR-4, CA-5 | MANAGE 4.2, MANAGE 4.1 | none | none | 10.1, 10.2 |
+
+### Reading the ISO/IEC 42001 column
+
+ISO/IEC 42001:2023 is the management-system standard for AI. The column gives the clause of the main body (4 through 10) or the Annex A control that an ACTOR control supports. The numbers are references only; the standard's text is not reproduced. An organization certified to 42001 can use the column two ways.
+
+First, to place ACTOR evidence in the AI management system. Most Extends controls land on a clause or Annex A control the organization already operates: Govern on clauses 4 to 6 and 9 and on A.2, A.3, and A.10; Inventory on A.4; the data controls in Harden on A.7; logging on A.6.2.8; incident work on A.8.4 and clause 10.
+
+Second, to see what ACTOR adds. 42001 addresses responsible use (A.9) and responsible design and operation (A.6) at the level of processes and objectives. It has no controls for agent identity, delegated authority, least agency, action risk levels and human approval of agent actions, untrusted content handling, tool and egress enforcement, agent behavior baselines, or halt mechanisms. ACTOR's Delegate and Defend functions, and the agent-specific parts of Monitor, map to A.6.1.3, A.6.2.6, and A.9.2 because those are the nearest homes, not because 42001 states the requirement. For a 42001-certified organization that deploys agents, those are the controls to add to the risk treatment plan under clause 6.1.3.
 
 ### ACTOR controls by NIST CSF 2.0 category
 
@@ -858,4 +866,4 @@ In October 2026, NIST published ten design tenets for agent identity, authentica
 
 DEL-AP-02 goes beyond tenet 05: the approval must come through a channel the agent cannot control or read, bound to the exact action, so the agent cannot produce the human's approval itself.
 
-Planned for v0.2: mappings to the NIST Cyber AI Profile (IR 8596), NIST COSAiS overlays, the CSA AI Controls Matrix, ISO/IEC 42001, MITRE ATLAS, the ISACA AAISM job practice, the EU AI Act, NIST's key practices for AI incident readiness and response, the OWASP Agent Control Standard (ACS), the SANS Critical AI Security Guidelines, the SANS AI Security Maturity Model, and the AI Defense Matrix. The Delegate function will continue to be aligned with the NIST NCCoE Software and AI Agent Identity and Authorization project as it matures.
+Planned for v0.2: mappings to the NIST Cyber AI Profile (IR 8596), NIST COSAiS overlays, the CSA AI Controls Matrix, MITRE ATLAS, the ISACA AAISM job practice, the EU AI Act, NIST's key practices for AI incident readiness and response, the OWASP Agent Control Standard (ACS), the SANS Critical AI Security Guidelines, the SANS AI Security Maturity Model, and the AI Defense Matrix. The Delegate function will continue to be aligned with the NIST NCCoE Software and AI Agent Identity and Authorization project as it matures.
