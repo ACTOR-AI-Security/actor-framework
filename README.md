@@ -104,7 +104,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before commenting. It explains what make
 
 ## Companion book
 
-*The AI Security and Governance Field Guide: Protecting Your Organization in the Age of AI* (Robert Fernandes, 2026) is based on ACTOR. It gives leaders checklists, templates, and a 90-day plan. Available in paperback and Kindle: [Buy on Amazon](https://www.amazon.com/dp/B0HRRT5Q2H).
+*The AI Security and Governance Field Guide: Protecting Your Organization in the Age of AI* (Robert Fernandes, 2026) is based on ACTOR. It gives leaders checklists, templates, and a 90-day plan. Available in paperback and Kindle: [Buy on Amazon](https://www.amazon.com/dp/B0HRRT5Q2H). A Spanish edition, *Guía de seguridad y gobernanza de la IA*, is in preparation. Its Latin America reference table is maintained in [latam-authorities.md](latam-authorities.md).
 
 ## Citing ACTOR
 
